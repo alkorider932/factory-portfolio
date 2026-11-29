@@ -1,5 +1,5 @@
 {
-  "version": "3.0",
+  "version": "4.0",
   "show_prices": false,
   "cta_username": "preevolution_new",
   "formats": [
@@ -26,6 +26,10 @@
     {
       "id": "motion",
       "label": "Моушн и Инфографика"
+    },
+    {
+      "id": "broll",
+      "label": "B-Roll и Футажи"
     }
   ],
   "goals": [
@@ -66,6 +70,10 @@
     {
       "id": "experts",
       "label": "Эксперты"
+    },
+    {
+      "id": "logistics",
+      "label": "Логистика и B2B"
     }
   ],
   "items": [
@@ -327,6 +335,676 @@
       "price_cost": "~$3-5 за ролик",
       "video": "videos/10_hybrid_farm_reel.mp4",
       "poster": "posters/10_hybrid_farm_reel.jpg"
+    },
+    {
+      "id": "12_remade_wool_patagonia",
+      "title": "ReMade: войлочная анимация (Patagonia)",
+      "format": "series",
+      "format_label": "AI-Сериал",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": [
+        "beauty",
+        "experts"
+      ],
+      "niche_label": "Бренды и Товарка",
+      "duration": "30s",
+      "tagline": "Стоп-моушн сторителлинг про маркетинг с живой фактурой валяной шерсти.",
+      "how_it_works": [
+        "Необычная фактура войлока выделяется в ленте среди однотипных говорящих голов.",
+        "Сценарный сторителлинг держит до конца за счет смены локаций и предметных деталей."
+      ],
+      "tech": "Veo 3.1 (Stop-Motion Wool) + Озвучка",
+      "factory_fit": "Серии сторителлинг-кейсов под любой бренд или товар",
+      "turnaround": "2-3 дня",
+      "price_client": null,
+      "price_cost": "~$3-6 за ролик",
+      "video": "videos/12_remade_wool_patagonia.mp4",
+      "poster": "posters/12_remade_wool_patagonia.jpg"
+    },
+    {
+      "id": "13_remade_wool_ikea",
+      "title": "ReMade: эффект IKEA (войлок)",
+      "format": "series",
+      "format_label": "AI-Сериал",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": [
+        "it",
+        "experts"
+      ],
+      "niche_label": "Сервисы и Маркетинг",
+      "duration": "31s",
+      "tagline": "Психологический разбор бренда с единым персонажем в технике шерстяного 3D.",
+      "how_it_works": [
+        "Удерживает внимание зрителя за счет микро-деталей рук, стола и инсайта на первых секундах.",
+        "Формат легко масштабируется серией роликов под разборы продуктов и психологии продаж."
+      ],
+      "tech": "Veo 3.1 + Консистентный персонаж + Титры",
+      "factory_fit": "Регулярная рубрика разборов для экспертов и брендов",
+      "turnaround": "2-3 дня",
+      "price_client": null,
+      "price_cost": "~$3-6 за ролик",
+      "video": "videos/13_remade_wool_ikea.mp4",
+      "poster": "posters/13_remade_wool_ikea.jpg"
+    },
+    {
+      "id": "14_remade_pixel_pokemon",
+      "title": "ReMade: пиксель-арт (Mew 1996)",
+      "format": "series",
+      "format_label": "AI-Сериал",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": [
+        "it",
+        "experts"
+      ],
+      "niche_label": "IT и Контент",
+      "duration": "36s",
+      "tagline": "Ретро-эстетика 16-bit игр с единой героиней для виральных историй.",
+      "how_it_works": [
+        "Ностальгический пиксельный визуал мгновенно цепляет взрослую платежеспособную аудиторию.",
+        "Единый персонаж сохраняет узнаваемость аккаунта из серии в серию."
+      ],
+      "tech": "Pixel Art VEO + Синхронные титры",
+      "factory_fit": "Виральные бренд-истории для IT, гейминга и инфопродуктов",
+      "turnaround": "2-3 дня",
+      "price_client": null,
+      "price_cost": "~$3-6 за ролик",
+      "video": "videos/14_remade_pixel_pokemon.mp4",
+      "poster": "posters/14_remade_pixel_pokemon.jpg"
+    },
+    {
+      "id": "15_remade_pixel_nintendo",
+      "title": "ReMade: пиксельный киберпанк (Nintendo)",
+      "format": "series",
+      "format_label": "AI-Сериал",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": [
+        "it",
+        "experts"
+      ],
+      "niche_label": "IT и Медиа",
+      "duration": "44s",
+      "tagline": "Длинная сюжетная арка в стиле аниме-пиксель-арт без единого съемочного дня.",
+      "how_it_works": [
+        "Неоновая картинка и плотный сюжет удерживают досматриваемость даже на 44 секундах.",
+        "Легко переносится на любую нишу через замену истории и финала под продукт."
+      ],
+      "tech": "Pixel Cyberpunk VEO + SFX",
+      "factory_fit": "Охватные лонг-шорты на холодную аудиторию",
+      "turnaround": "2-3 дня",
+      "price_client": null,
+      "price_cost": "~$4-7 за ролик",
+      "video": "videos/15_remade_pixel_nintendo.mp4",
+      "poster": "posters/15_remade_pixel_nintendo.jpg"
+    },
+    {
+      "id": "16_remade_isometric_marble",
+      "title": "ReMade: золотой изометрик-трек",
+      "format": "photoreal",
+      "format_label": "Фотореал",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": [
+        "auto",
+        "beauty"
+      ],
+      "niche_label": "Продукт и Премиум",
+      "duration": "30s",
+      "tagline": "Залипательная кинетическая физика металла с озвучкой смысла.",
+      "how_it_works": [
+        "Физика движения золотого шара работает как визуальный магнит до самой развязки.",
+        "Подходит под дорогие продукты, когда важен статус и чистая премиальная картинка."
+      ],
+      "tech": "Photoreal 3D Physics VEO + Диктор",
+      "factory_fit": "Фоновый или имиджевый видеоряд под высокий чек",
+      "turnaround": "2 дня",
+      "price_client": null,
+      "price_cost": "~$3-5 за ролик",
+      "video": "videos/16_remade_isometric_marble.mp4",
+      "poster": "posters/16_remade_isometric_marble.jpg"
+    },
+    {
+      "id": "17_remade_mascot_ultra",
+      "title": "ReMade: 3D-маскот презентация",
+      "format": "avatar",
+      "format_label": "Аватар и Эксперт",
+      "goal": "offer",
+      "goal_label": "Прямой оффер",
+      "niches": [
+        "it",
+        "experts"
+      ],
+      "niche_label": "Агентства и IT",
+      "duration": "36s",
+      "tagline": "Фирменный 3D-герой агентства в студии с прямой подачей оффера.",
+      "how_it_works": [
+        "Персонаж работает как лицо бренда вместо основателя или ведущего.",
+        "Закрепленный образ можно ставить в шапку профиля и серию прогревающих роликов."
+      ],
+      "tech": "Custom 3D Mascot + Lip-sync + VEO",
+      "factory_fit": "Упаковка бренда и автоворонок без съемок команды",
+      "turnaround": "2-3 дня",
+      "price_client": null,
+      "price_cost": "~$3-6 за ролик",
+      "video": "videos/17_remade_mascot_ultra.mp4",
+      "poster": "posters/17_remade_mascot_ultra.jpg"
+    },
+    {
+      "id": "18_vladimir_gold_charter",
+      "title": "Arneis: чартер золота за 72ч",
+      "format": "motion",
+      "format_label": "Моушн и Графика",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": [
+        "logistics",
+        "auto"
+      ],
+      "niche_label": "Логистика и ВЭД",
+      "duration": "30s",
+      "tagline": "Авиа-чартер, таймер и маршруты по карте мира со швейцарской версткой.",
+      "how_it_works": [
+        "Живой 3D-спикер в паре с картой маршрута PEK -> SVO и таймером обратного отсчета.",
+        "Сложный логистический кейс подается прозрачно за 30 секунд без воды."
+      ],
+      "tech": "Remotion Swiss + 3D-аватар + Карты + SFX",
+      "factory_fit": "Твердые B2B-кейсы по логистике, импорту и срокам",
+      "turnaround": "2-3 дня",
+      "price_client": null,
+      "price_cost": "~$3-6 за ролик",
+      "video": "videos/18_vladimir_gold_charter.mp4",
+      "poster": "posters/18_vladimir_gold_charter.jpg"
+    },
+    {
+      "id": "19_vladimir_20m_containers",
+      "title": "Arneis: 20 млн зависли и контейнеры",
+      "format": "motion",
+      "format_label": "Моушн и Графика",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": [
+        "logistics",
+        "auto"
+      ],
+      "niche_label": "Логистика и ВЭД",
+      "duration": "28s",
+      "tagline": "Разбор застрявшей партии с контейнерами, маршрутом по РФ и досье выпуска.",
+      "how_it_works": [
+        "Открывается красным алертом ФТС на 20 000 000 Р и сразу забирает внимание бизнеса.",
+        "Карты маршрута, контейнеры и штамп 0 Р штрафов доказывают экспертизу."
+      ],
+      "tech": "Remotion Swiss Grid + UI-алерты + 3D-аватар",
+      "factory_fit": "Продающие кейсы спасения груза и денег клиента",
+      "turnaround": "2-3 дня",
+      "price_client": null,
+      "price_cost": "~$3-6 за ролик",
+      "video": "videos/19_vladimir_20m_containers.mp4",
+      "poster": "posters/19_vladimir_20m_containers.jpg"
+    },
+    {
+      "id": "20_vladimir_customs_dark",
+      "title": "Arneis: таможенный кризис (тёмный стиль)",
+      "format": "motion",
+      "format_label": "Моушн и Графика",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": [
+        "logistics"
+      ],
+      "niche_label": "Логистика и Таможня",
+      "duration": "28s",
+      "tagline": "Тёмный кинематографичный разбор морской и ж/д логистики без спикера в кадре.",
+      "how_it_works": [
+        "Высококонтрастная инфографика и крупные цифры фокусируют внимание только на сути кейса.",
+        "Подходит для экспертов и B2B-компаний, которые не хотят светить лицо в кадре."
+      ],
+      "tech": "Remotion Dark Motion + Озвучка + Саунд-дизайн",
+      "factory_fit": "Безликие B2B-кейсы с высокой плотностью смысла",
+      "turnaround": "2 дня",
+      "price_client": null,
+      "price_cost": "~$3-5 за ролик",
+      "video": "videos/20_vladimir_customs_dark.mp4",
+      "poster": "posters/20_vladimir_customs_dark.jpg"
+    },
+    {
+      "id": "21_vladimir_vcme_containers",
+      "title": "Контейнеры в стиле Vox-коллажа",
+      "format": "motion",
+      "format_label": "Моушн и Графика",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": [
+        "logistics"
+      ],
+      "niche_label": "Логистика и B2B",
+      "duration": "13s",
+      "tagline": "Динамичные вырезки морских контейнеров, маркеры текста и быстрый монтаж за 13с.",
+      "how_it_works": [
+        "Коллажная подача с выделением ключевых слов желтым маркером дает высокий досмотр.",
+        "Быстрый темп 13 секунд отлично заходит под пересылки и репосты в B2B-нишах."
+      ],
+      "tech": "Vox Collage Motion + Маркер-титры",
+      "factory_fit": "Быстрые B2B-вбросы и серии под трафик",
+      "turnaround": "1-2 дня",
+      "price_client": null,
+      "price_cost": "~$2-4 за ролик",
+      "video": "videos/21_vladimir_vcme_containers.mp4",
+      "poster": "posters/21_vladimir_vcme_containers.jpg"
+    },
+    {
+      "id": "22_natalia_vessels_bars",
+      "title": "Эксперт + живое видео + столбцы 60fps",
+      "format": "motion",
+      "format_label": "Моушн и Графика",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": [
+        "experts",
+        "beauty"
+      ],
+      "niche_label": "Эксперты и Нутрициология",
+      "duration": "8s",
+      "tagline": "Короткий виральный шаблон 60fps: окно с лайфстайлом + чистая белая плашка.",
+      "how_it_works": [
+        "Окно с живой съемкой цепляет взгляд за секунду, а текст сразу объясняет пользу.",
+        "Формат 8 секунд набирает 100%+ досмотров и переводит зрителя в описание."
+      ],
+      "tech": "Remotion 60fps + Live-врезка + Плашка",
+      "factory_fit": "Массовый ежедневный поток по 30 роликов в месяц",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$1-3 за ролик",
+      "video": "videos/22_natalia_vessels_bars.mp4",
+      "poster": "posters/22_natalia_vessels_bars.jpg"
+    },
+    {
+      "id": "23_natalia_bile_3d_bars",
+      "title": "Карточки-столбцы продуктов (3D-рейтинг)",
+      "format": "motion",
+      "format_label": "Моушн и Графика",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": [
+        "experts"
+      ],
+      "niche_label": "Эксперты и Здоровье",
+      "duration": "10s",
+      "tagline": "Сочный фото-график из реальных продуктов на чистом фоне для сохранений.",
+      "how_it_works": [
+        "Зритель сходу считывает топ-5 позиций и сохраняет ролик в закладки.",
+        "Легко адаптируется под рейтинги товаров, услуг, сервисов или ошибок."
+      ],
+      "tech": "AI-объекты + Remotion 60fps + Типографика",
+      "factory_fit": "Контент под репосты, сохранения и подписки",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$2-3 за ролик",
+      "video": "videos/23_natalia_bile_3d_bars.mp4",
+      "poster": "posters/23_natalia_bile_3d_bars.jpg"
+    },
+    {
+      "id": "24_natalia_12plates_grid",
+      "title": "Сетка 12 вариантов: Идеально / Избегать",
+      "format": "motion",
+      "format_label": "Моушн и Графика",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": [
+        "experts",
+        "beauty"
+      ],
+      "niche_label": "Эксперты и Лайфстайл",
+      "duration": "8s",
+      "tagline": "Плотное визуальное сравнение 12 примеров с цветовыми тегами на одном экране.",
+      "how_it_works": [
+        "Светофорная разметка заставляет пересматривать ролик по 2-3 раза, чтобы все прочесть.",
+        "Отлично работает на виральные охваты в товарке, бьюти и экспертных блогах."
+      ],
+      "tech": "Grid Comparison Engine + Цветовые маркеры",
+      "factory_fit": "Серийный формат под быстрый набор охватов",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$1-3 за ролик",
+      "video": "videos/24_natalia_12plates_grid.mp4",
+      "poster": "posters/24_natalia_12plates_grid.jpg"
+    },
+    {
+      "id": "25_natalia_gluten_cards",
+      "title": "Карточки сравнения (Миф vs Факт 60fps)",
+      "format": "motion",
+      "format_label": "Моушн и Графика",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": [
+        "experts"
+      ],
+      "niche_label": "Эксперты и Разборы",
+      "duration": "18s",
+      "tagline": "Две стеклянные карточки сравнения с плавной анимацией текста на градиенте.",
+      "how_it_works": [
+        "Разбивает частые возражения или мифы рынка парой наглядных плашек.",
+        "Собирается конвейером под десятки тем из базы знаний клиента за один проход."
+      ],
+      "tech": "Glassmorphism Remotion 60fps + Титры",
+      "factory_fit": "Снятие возражений и прогрев холодного трафика",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$1-3 за ролик",
+      "video": "videos/25_natalia_gluten_cards.mp4",
+      "poster": "posters/25_natalia_gluten_cards.jpg"
+    },
+    {
+      "id": "26_natalia_hook_lifestyle",
+      "title": "Живой хук 6с с плашкой (Лайфстайл)",
+      "format": "avatar",
+      "format_label": "Аватар и Эксперт",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": [
+        "experts",
+        "beauty"
+      ],
+      "niche_label": "Эксперты и Блоги",
+      "duration": "6s",
+      "tagline": "Быстрый живой кадр из телефона + аккуратная тёмная плашка с вопросом-триггером.",
+      "how_it_works": [
+        "Выглядит максимально нативно, без перегруженного монтажа и рекламного флера.",
+        "Формат за 6 секунд дает 100%+ досмотров пока зритель дочитывает текст."
+      ],
+      "tech": "Live Raw + Динамическая плашка + Трендовый звук",
+      "factory_fit": "Конвейер из лайфстайл-исходников клиента на 50+ аккаунтов",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$1-2 за ролик",
+      "video": "videos/26_natalia_hook_lifestyle.mp4",
+      "poster": "posters/26_natalia_hook_lifestyle.jpg"
+    },
+    {
+      "id": "27_broll_anton_bali_temple",
+      "title": "B-Roll: бег по храму (Бали, лайфстайл)",
+      "format": "broll",
+      "format_label": "B-Roll",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": [
+        "experts",
+        "auto"
+      ],
+      "niche_label": "Лайфстайл и Блоги",
+      "duration": "25s",
+      "tagline": "Живая динамичная съемка для фонов, хуков и вставок в экспертные рилсы.",
+      "how_it_works": [
+        "Готовая база живых футажей без стоковой фальши - люди досматривают естественную картинку.",
+        "На каждый кадр накладывается титр-хук, голос или перебивка под любую тему."
+      ],
+      "tech": "Live 1080p B-Roll + Уникализация (uniq.sh)",
+      "factory_fit": "Подложка под десятки хуков и прогрев личного бренда",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$1-2 за сборку",
+      "video": "videos/27_broll_anton_bali_temple.mp4",
+      "poster": "posters/27_broll_anton_bali_temple.jpg"
+    },
+    {
+      "id": "28_broll_anton_bmw_cabrio",
+      "title": "B-Roll: кабриолет BMW у побережья",
+      "format": "broll",
+      "format_label": "B-Roll",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": [
+        "auto",
+        "experts"
+      ],
+      "niche_label": "Авто и Премиум",
+      "duration": "10s",
+      "tagline": "Динамика от первого лица за рулем для авто-ниш, статусного лайфстайла и офферов.",
+      "how_it_works": [
+        "Кадр со спины и руля мгновенно задает статус и дорогой контекст без пафосных слов.",
+        "Легко режется в первые 3 секунды под замену хука в ферме аккаунтов."
+      ],
+      "tech": "Live B-Roll 1080p + Стабилизация + Цветокор",
+      "factory_fit": "Хуки и фоны под авто, инвестиции и консалтинг",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$1-2 за сборку",
+      "video": "videos/28_broll_anton_bmw_cabrio.mp4",
+      "poster": "posters/28_broll_anton_bmw_cabrio.jpg"
+    },
+    {
+      "id": "29_broll_anton_macbook",
+      "title": "B-Roll: работа за ноутбуком (эксперт)",
+      "format": "broll",
+      "format_label": "B-Roll",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": [
+        "it",
+        "experts"
+      ],
+      "niche_label": "IT и Эксперты",
+      "duration": "8s",
+      "tagline": "Спокойный рабочий план для текстовых рилсов, разборов и озвучек.",
+      "how_it_works": [
+        "Нейтральный рабочий кадр не спорит с текстом поверх и отлично читается в ленте.",
+        "Подходит для ежедневной выкладки мыслей, кейсов и ссылок в шапку."
+      ],
+      "tech": "Live Studio B-Roll 1080p + Плавная динамика",
+      "factory_fit": "Фон под экспертные текстовые хуки и разборы",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$1-2 за сборку",
+      "video": "videos/29_broll_anton_macbook.mp4",
+      "poster": "posters/29_broll_anton_macbook.jpg"
+    },
+    {
+      "id": "30_broll_ai_milan_bag",
+      "title": "AI B-Roll: макро-съемка в бутике",
+      "format": "broll",
+      "format_label": "B-Roll",
+      "goal": "offer",
+      "goal_label": "Прямой оффер",
+      "niches": [
+        "beauty"
+      ],
+      "niche_label": "Бьюти и Товарка",
+      "duration": "8s",
+      "tagline": "Кинематографичный товарный перебивочный план уровня модного глянца.",
+      "how_it_works": [
+        "Передает фактуру кожи и фурнитуры без аренды бутика и предметного фотографа.",
+        "Идеально закрывает перебивки в рекламных и имиджевых роликах бренда."
+      ],
+      "tech": "Veo 3.1 Photoreal B-Roll",
+      "factory_fit": "Товарные перебивки под e-commerce, сумки, одежду и бьюти",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$1-3 за шот",
+      "video": "videos/30_broll_ai_milan_bag.mp4",
+      "poster": "posters/30_broll_ai_milan_bag.jpg"
+    },
+    {
+      "id": "31_broll_ai_night_van",
+      "title": "AI B-Roll: ночной склад и отгрузка",
+      "format": "broll",
+      "format_label": "B-Roll",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": [
+        "logistics",
+        "auto"
+      ],
+      "niche_label": "Логистика и Карго",
+      "duration": "8s",
+      "tagline": "Атмосферный ночной план фургона и коробок на складе без выезда на съемку.",
+      "how_it_works": [
+        "Создает живое ощущение реального опта, производства и доставки из Европы или Китая.",
+        "Закрывает потребность в перебивках для логистики, товарного бизнеса и кейсов."
+      ],
+      "tech": "Veo 3.1 Atmospheric I2V",
+      "factory_fit": "Перебивки под карго, склады, производство и B2B-истории",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$1-3 за шот",
+      "video": "videos/31_broll_ai_night_van.mp4",
+      "poster": "posters/31_broll_ai_night_van.jpg"
+    },
+    {
+      "id": "32_pintopay_global_card",
+      "title": "Pintopay: финтех-карта (3D-аватар + UI)",
+      "format": "ui",
+      "format_label": "Продуктовый UI",
+      "goal": "offer",
+      "goal_label": "Прямой оффер",
+      "niches": [
+        "it"
+      ],
+      "niche_label": "Финтех и Сервисы",
+      "duration": "33s",
+      "tagline": "3D-ведущий презентует карту, Apple Pay / Google Pay и сценарий оплаты.",
+      "how_it_works": [
+        "Чистый светлый фон, крупный макет карты и динамичный разбор преимуществ за 33 сек.",
+        "Снимает технические вопросы новичка и сразу ведет на выпуск карты."
+      ],
+      "tech": "3D-аватар + Remotion UI + SFX",
+      "factory_fit": "Продуктовый промо-ролик под финтех, SaaS и сервисы",
+      "turnaround": "2-3 дня",
+      "price_client": null,
+      "price_cost": "~$3-6 за ролик",
+      "video": "videos/32_pintopay_global_card.mp4",
+      "poster": "posters/32_pintopay_global_card.jpg"
+    },
+    {
+      "id": "33_vox_netflix_collage",
+      "title": "Netflix vs Blockbuster: Vox-коллаж",
+      "format": "motion",
+      "format_label": "Моушн и Графика",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": [
+        "it",
+        "experts"
+      ],
+      "niche_label": "Бизнес и Маркетинг",
+      "duration": "30s",
+      "tagline": "Газетные вырезки, текстуры бетона и динамичная документальная подача.",
+      "how_it_works": [
+        "Премиальный документальный стиль как у топовых бизнес-каналов YouTube и Reels.",
+        "Высокая глубина текстур и звук держат удержание лучше, чем обычная нарезка."
+      ],
+      "tech": "Vox Photoreal Collage Engine + SFX",
+      "factory_fit": "Разборы брендов, провалов и бизнес-историй на охваты",
+      "turnaround": "2-3 дня",
+      "price_client": null,
+      "price_cost": "~$3-6 за ролик",
+      "video": "videos/33_vox_netflix_collage.mp4",
+      "poster": "posters/33_vox_netflix_collage.jpg"
+    },
+    {
+      "id": "34_pronin_ai_bot_vs_mgr",
+      "title": "AI-бот vs Менеджер: моушн-система",
+      "format": "motion",
+      "format_label": "Моушн и Графика",
+      "goal": "offer",
+      "goal_label": "Прямой оффер",
+      "niches": [
+        "it",
+        "logistics"
+      ],
+      "niche_label": "IT и B2B-автоматизация",
+      "duration": "51s",
+      "tagline": "Сравнение скорости и экономики AI-бота против живого отдела продаж.",
+      "how_it_works": [
+        "Весы, графики и модульные схемы показывают выгоду автоматизации в деньгах.",
+        "Работает как полноценная видео-презентация под B2B-трафик и переписки с ЛПР."
+      ],
+      "tech": "Pronin Motion MCP + Remotion + Диктор",
+      "factory_fit": "Продающие B2B-разборы для IT-решений и автоматизации",
+      "turnaround": "2-3 дня",
+      "price_client": null,
+      "price_cost": "~$4-7 за ролик",
+      "video": "videos/34_pronin_ai_bot_vs_mgr.mp4",
+      "poster": "posters/34_pronin_ai_bot_vs_mgr.jpg"
+    },
+    {
+      "id": "35_bali_factory_showcase",
+      "title": "Завод контента: архитектура 6 цехов",
+      "format": "ui",
+      "format_label": "Продуктовый UI",
+      "goal": "offer",
+      "goal_label": "Прямой оффер",
+      "niches": [
+        "it",
+        "experts"
+      ],
+      "niche_label": "IT и Продажи",
+      "duration": "49s",
+      "tagline": "Пайплайн завода на одном экране: сценарий, сториборд, монтаж, звук и титры.",
+      "how_it_works": [
+        "Наглядно показывает заказчику, из каких узлов состоит автономное производство роликов.",
+        "Снимает возражение 'как это вообще работает под капотом' за 49 секунд."
+      ],
+      "tech": "Remotion Continuous Canvas + UI-схемы",
+      "factory_fit": "Флагманская презентация сложных IT-продуктов и агентств",
+      "turnaround": "3 дня",
+      "price_client": null,
+      "price_cost": "~$4-7 за ролик",
+      "video": "videos/35_bali_factory_showcase.mp4",
+      "poster": "posters/35_bali_factory_showcase.jpg"
+    },
+    {
+      "id": "36_big_boss_3d_drama",
+      "title": "Big Boss: 3D-драма на рынке Китая",
+      "format": "series",
+      "format_label": "AI-Сериал",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": [
+        "logistics",
+        "auto"
+      ],
+      "niche_label": "Карго и Бизнес",
+      "duration": "46s",
+      "tagline": "Сюжетный 3D-эпизод с напряженным диалогом, персонажами и титрами.",
+      "how_it_works": [
+        "Высокая плотность конфликта и мимики заставляет досмотреть сцену до развязки.",
+        "В финал нативно встраивается оффер компании без рекламной паузы."
+      ],
+      "tech": "Veo 3.1 + Character Lock + Whisper Титры",
+      "factory_fit": "Сюжетный сериал на 10-30 эпизодов в месяц под бизнес-нишу",
+      "turnaround": "2-3 дня",
+      "price_client": null,
+      "price_cost": "~$3-6 за серию",
+      "video": "videos/36_big_boss_3d_drama.mp4",
+      "poster": "posters/36_big_boss_3d_drama.jpg"
+    },
+    {
+      "id": "37_prato_female_podcast",
+      "title": "AI-подкаст: женский спикер в студии",
+      "format": "avatar",
+      "format_label": "Аватар и Эксперт",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": [
+        "beauty",
+        "experts"
+      ],
+      "niche_label": "Бьюти и Товарка",
+      "duration": "38s",
+      "tagline": "Реалистичный женский аватар у студийного микрофона с B-roll перебивками.",
+      "how_it_works": [
+        "Дополняет мужские подкаст-форматы женским образом для бьюти, моды и консалтинга.",
+        "Позволяет снимать десятки экспертных мнений в неделю без студии."
+      ],
+      "tech": "Female Podcast Avatar + Lip-sync + B-Roll",
+      "factory_fit": "Контент-машина для женских брендов, экспертов и шоурумов",
+      "turnaround": "1-2 дня",
+      "price_client": null,
+      "price_cost": "~$2-5 за ролик",
+      "video": "videos/37_prato_female_podcast.mp4",
+      "poster": "posters/37_prato_female_podcast.jpg"
     }
   ]
 }
