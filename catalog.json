@@ -1,5 +1,5 @@
 {
-  "version": "5.2",
+  "version": "5.3",
   "show_prices": false,
   "cta_username": "preevolution_new",
   "formats": [
@@ -124,8 +124,8 @@
       "poster": "posters/01_gta_sketch.jpg"
     },
     {
-      "id": "05_ui_service_offer",
-      "title": "UI-оффер: карта через бот",
+      "id": "06_ui_app_flow",
+      "title": "UI-оффер: оплата сервисов",
       "format": "uimotion",
       "format_label": "UI-Моушн",
       "goal": "offer",
@@ -134,21 +134,21 @@
         "stream",
         "ru"
       ],
-      "niche_label": "Финтех и Боты",
+      "niche_label": "Финтех и SaaS",
       "lang": "RU",
       "duration": "15s",
-      "tagline": "Путь в Telegram-бот за 15 секунд: 3 шага на экране и бонус $10.",
+      "tagline": "Иконки ChatGPT и Spotify плюс карта в кадре ведут за бонусом $10.",
       "how_it_works": [
-        "Контрастный оранжевый фон и крупные плашки шагов показывают выпуск карты Visa с e-sim быстрее скринкаста.",
-        "Конкретный ник @pintopaybot в кадре и оффер «+10 долларов на счёт» сразу переводят зрителя в поиск Telegram."
+        "Летающие логотипы ChatGPT, Claude и Spotify с первой секунды цепляют тех, у кого не проходят оплаты из РФ.",
+        "Ясная связка «иконки сервисов -> карта -> бонус $10» за 15 секунд переводит зрителя в бот @pintopaybot без лишних шагов."
       ],
-      "tech": "3D-персонаж + UI-оверлей + Моушн",
-      "factory_fit": "Конверсионный шаблон под IT и подписки",
+      "tech": "Гибрид 3D + Продуктовая графика",
+      "factory_fit": "Легко адаптируется под любой бот, SaaS или воронку",
       "turnaround": "1-2 дня",
       "price_client": null,
       "price_cost": "~$2-4 за ролик",
-      "video": "videos/05_ui_service_offer.mp4",
-      "poster": "posters/05_ui_service_offer.jpg"
+      "video": "videos/06_ui_app_flow.mp4",
+      "poster": "posters/06_ui_app_flow.jpg"
     },
     {
       "id": "08_avatar_podcast",
@@ -194,7 +194,7 @@
       "tagline": "Реальные телефоны на столе доказывают масштаб залива на 50 сеток.",
       "how_it_works": [
         "Живой кадр шести физических айфонов с лентой рилсов убивает возражение рынка: «а ферма точно существует?».",
-        "Идёт на одной озвучке с роликом №35: позволяет столкнуть в тесте живое железо против кодовой UI-схемы."
+        "Цифры «100 уникальных роликов на 50 аккаунтов в одного» отсекают зевак и переводят тёплый B2B-запрос сразу в личку."
       ],
       "tech": "Гибридный монтаж + Кинетические титры",
       "factory_fit": "Флагманский ролик под закреп и прогрев",
@@ -203,33 +203,6 @@
       "price_cost": "~$3-5 за ролик",
       "video": "videos/10_hybrid_farm_reel.mp4",
       "poster": "posters/10_hybrid_farm_reel.jpg"
-    },
-    {
-      "id": "35_bali_factory_showcase",
-      "title": "Схема завода: 6 цехов",
-      "format": "uimotion",
-      "format_label": "UI-Моушн",
-      "goal": "offer",
-      "goal_label": "Прямой оффер и Лиды",
-      "markets": [
-        "flagship",
-        "ru"
-      ],
-      "niche_label": "B2B и Трафик",
-      "lang": "RU",
-      "duration": "49s",
-      "tagline": "Инженерная карта конвейера на 100 роликов в сутки с оффером в ЛС.",
-      "how_it_works": [
-        "Непрерывный пролёт камеры по узлам и агентам в Remotion доказывает системность конвейера без воды.",
-        "Цифры «100 уникальных роликов на 50 аккаунтов в одного» отсекают зевак и ведут в личку за объёмом трафика."
-      ],
-      "tech": "Remotion Continuous Canvas + UI-схемы",
-      "factory_fit": "Флагманская презентация сложных IT-продуктов и агентств",
-      "turnaround": "3 дня",
-      "price_client": null,
-      "price_cost": "~$4-7 за ролик",
-      "video": "videos/35_bali_factory_showcase.mp4",
-      "poster": "posters/35_bali_factory_showcase.jpg"
     },
     {
       "id": "09_motion_case_3m",
@@ -259,8 +232,8 @@
       "poster": "posters/09_motion_case_3m.jpg"
     },
     {
-      "id": "12_remade_wool_patagonia",
-      "title": "Войлочный сторителлинг: Patagonia",
+      "id": "13_remade_wool_ikea",
+      "title": "Войлочный разбор: эффект IKEA",
       "format": "series3d",
       "format_label": "3D-Сюжеты",
       "goal": "trust",
@@ -269,21 +242,21 @@
         "flagship",
         "en"
       ],
-      "niche_label": "Агентства и B2B",
+      "niche_label": "Агентства и Эксперты",
       "lang": "EN",
-      "duration": "30s",
-      "tagline": "Тактильная 3D-шерсть и разбор парадокса продаж на рынке США.",
+      "duration": "31s",
+      "tagline": "Психология наценки x5 через кукольный стоп-моушн на английском.",
       "how_it_works": [
-        "Редкая фактура валяной шерсти выделяет ролик среди плоских говорящих голов и пластикового ИИ-видео.",
-        "Цифры кейса Patagonia подводят к выводу на 25-й секунде и продают подход студии ReMade."
+        "Тезис «клиент ценит продукт в 5 раз выше, когда собирает сам» забирает внимание с первых 3 секунд.",
+        "Тактильная шерстяная фактура выделяет рубрику среди пластикового ИИ-видео и заходит на аудиторию США (кейс ReMade)."
       ],
-      "tech": "Veo 3.1 (Stop-Motion Wool) + Озвучка",
-      "factory_fit": "Серии сторителлинг-кейсов под любой бренд или товар",
+      "tech": "Veo 3.1 + Консистентный персонаж + Титры",
+      "factory_fit": "Регулярная рубрика разборов для экспертов и брендов",
       "turnaround": "2-3 дня",
       "price_client": null,
       "price_cost": "~$3-6 за ролик",
-      "video": "videos/12_remade_wool_patagonia.mp4",
-      "poster": "posters/12_remade_wool_patagonia.jpg"
+      "video": "videos/13_remade_wool_ikea.mp4",
+      "poster": "posters/13_remade_wool_ikea.jpg"
     },
     {
       "id": "19_vladimir_20m_containers",
@@ -448,60 +421,6 @@
       "poster": "posters/02_series_sklad.jpg"
     },
     {
-      "id": "06_ui_app_flow",
-      "title": "UI-оффер: оплата сервисов",
-      "format": "uimotion",
-      "format_label": "UI-Моушн",
-      "goal": "offer",
-      "goal_label": "Прямой оффер и Лиды",
-      "markets": [
-        "stream",
-        "ru"
-      ],
-      "niche_label": "Финтех и SaaS",
-      "lang": "RU",
-      "duration": "15s",
-      "tagline": "Иконки ChatGPT и Spotify плюс карта в кадре ведут за бонусом $10.",
-      "how_it_works": [
-        "Летающие логотипы ChatGPT, Claude и Spotify с первой секунды цепляют тех, у кого не проходят оплаты из РФ.",
-        "В паре с роликом №05 показывает, как крутить один оффер Pintopay через разные визуальные заходы в УБТ-сетке."
-      ],
-      "tech": "Гибрид 3D + Продуктовая графика",
-      "factory_fit": "Легко адаптируется под любой бот, SaaS или воронку",
-      "turnaround": "1-2 дня",
-      "price_client": null,
-      "price_cost": "~$2-4 за ролик",
-      "video": "videos/06_ui_app_flow.mp4",
-      "poster": "posters/06_ui_app_flow.jpg"
-    },
-    {
-      "id": "13_remade_wool_ikea",
-      "title": "Войлочный разбор: эффект IKEA",
-      "format": "series3d",
-      "format_label": "3D-Сюжеты",
-      "goal": "trust",
-      "goal_label": "Доверие и Кейсы",
-      "markets": [
-        "flagship",
-        "en"
-      ],
-      "niche_label": "Агентства и Эксперты",
-      "lang": "EN",
-      "duration": "31s",
-      "tagline": "Психология наценки x5 через кукольный стоп-моушн на английском.",
-      "how_it_works": [
-        "Тезис «клиент ценит продукт в 5 раз выше, когда собирает сам» забирает внимание с первых 3 секунд.",
-        "Единый шерстяной стиль с роликом №12 показывает, как собирать узнаваемую рубрику под рынок США (кейс ReMade)."
-      ],
-      "tech": "Veo 3.1 + Консистентный персонаж + Титры",
-      "factory_fit": "Регулярная рубрика разборов для экспертов и брендов",
-      "turnaround": "2-3 дня",
-      "price_client": null,
-      "price_cost": "~$3-6 за ролик",
-      "video": "videos/13_remade_wool_ikea.mp4",
-      "poster": "posters/13_remade_wool_ikea.jpg"
-    },
-    {
       "id": "23_natalia_bile_3d_bars",
       "title": "3D-рейтинг: столбцы из продуктов",
       "format": "infocards",
@@ -635,33 +554,6 @@
       "price_cost": "~$2-3 за ролик",
       "video": "videos/11_matrix_panda_pip.mp4",
       "poster": "posters/11_matrix_panda_pip.jpg"
-    },
-    {
-      "id": "04_photoreal_boutique",
-      "title": "AI-фотореал: товар в бутике",
-      "format": "photoreal",
-      "format_label": "AI-Фотореал",
-      "goal": "reach",
-      "goal_label": "Охват и Удержание",
-      "markets": [
-        "stream",
-        "ru"
-      ],
-      "niche_label": "E-com и Ритейл",
-      "lang": "RU",
-      "duration": "10s",
-      "tagline": "Модель с вашим флаконом в дорогом интерьере без аренды локации.",
-      "how_it_works": [
-        "Генерация деревянного бутика и мягкого света даёт картинку дорогого ритейла без аренды зала и камеры.",
-        "Продукт заказчика вписан в руки модели без искажений геометрии и считывается с первого взгляда."
-      ],
-      "tech": "Фотореал I2V + Цветокор",
-      "factory_fit": "Масштабируется под разные локации и товары",
-      "turnaround": "1 день",
-      "price_client": null,
-      "price_cost": "~$2-4 за ролик",
-      "video": "videos/04_photoreal_boutique.mp4",
-      "poster": "posters/04_photoreal_boutique.jpg"
     }
   ]
 }
