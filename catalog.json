@@ -1,28 +1,72 @@
 {
-  "version": "2.0",
+  "version": "3.0",
   "show_prices": false,
   "cta_username": "preevolution_new",
   "formats": [
-    { "id": "all", "label": "Все форматы" },
-    { "id": "series", "label": "AI-Сериалы и Скетчи" },
-    { "id": "photoreal", "label": "Фотореал и Локации" },
-    { "id": "ui", "label": "Продуктовый UI" },
-    { "id": "avatar", "label": "Аватар и Эксперт" },
-    { "id": "vox", "label": "VOX-коллаж" },
-    { "id": "motion", "label": "Моушн и Инфографика" }
+    {
+      "id": "all",
+      "label": "Все форматы"
+    },
+    {
+      "id": "series",
+      "label": "AI-Сериалы и Скетчи"
+    },
+    {
+      "id": "photoreal",
+      "label": "Фотореал и Локации"
+    },
+    {
+      "id": "ui",
+      "label": "Продуктовый UI"
+    },
+    {
+      "id": "avatar",
+      "label": "Аватар и Эксперт"
+    },
+    {
+      "id": "motion",
+      "label": "Моушн и Инфографика"
+    }
   ],
   "goals": [
-    { "id": "all", "label": "Любая задача" },
-    { "id": "viral", "label": "Вирал / Охваты" },
-    { "id": "trust", "label": "Доверие / Кейс" },
-    { "id": "offer", "label": "Прямой оффер" }
+    {
+      "id": "all",
+      "label": "Любая задача"
+    },
+    {
+      "id": "viral",
+      "label": "Вирал / Охваты"
+    },
+    {
+      "id": "trust",
+      "label": "Доверие / Кейс"
+    },
+    {
+      "id": "offer",
+      "label": "Прямой оффер"
+    }
   ],
   "niches": [
-    { "id": "all", "label": "Все ниши" },
-    { "id": "it", "label": "IT и Сервисы" },
-    { "id": "beauty", "label": "Бьюти и Товарка" },
-    { "id": "auto", "label": "Авто и Услуги" },
-    { "id": "experts", "label": "Эксперты" }
+    {
+      "id": "all",
+      "label": "Все ниши"
+    },
+    {
+      "id": "it",
+      "label": "IT и Сервисы"
+    },
+    {
+      "id": "beauty",
+      "label": "Бьюти и Товарка"
+    },
+    {
+      "id": "auto",
+      "label": "Авто и Услуги"
+    },
+    {
+      "id": "experts",
+      "label": "Эксперты"
+    }
   ],
   "items": [
     {
@@ -32,7 +76,10 @@
       "format_label": "AI-Сериал",
       "goal": "viral",
       "goal_label": "Вирал / Охваты",
-      "niches": ["auto", "beauty"],
+      "niches": [
+        "auto",
+        "beauty"
+      ],
       "niche_label": "Товарка и Услуги",
       "duration": "12s",
       "tagline": "Динамичный 3D-экшен в первые 2 секунды без съёмок.",
@@ -55,7 +102,11 @@
       "format_label": "AI-Сериал",
       "goal": "viral",
       "goal_label": "Вирал / Охваты",
-      "niches": ["experts", "it", "beauty"],
+      "niches": [
+        "experts",
+        "it",
+        "beauty"
+      ],
       "niche_label": "Эксперты и IT",
       "duration": "15s",
       "tagline": "Сюжетная сцена с постоянными 3D-героями и диалогом.",
@@ -78,7 +129,10 @@
       "format_label": "AI-Сериал",
       "goal": "viral",
       "goal_label": "Вирал / Охваты",
-      "niches": ["experts", "it"],
+      "niches": [
+        "experts",
+        "it"
+      ],
       "niche_label": "Эксперты и IT",
       "duration": "12s",
       "tagline": "Отсылка к культовой сцене плюс врезка референса в углу.",
@@ -95,105 +149,15 @@
       "poster": "posters/11_matrix_panda_pip.jpg"
     },
     {
-      "id": "12_ep01_big_boss",
-      "title": "Полная 3D-серия: «Большой Босс»",
-      "format": "series",
-      "format_label": "AI-Сериал",
-      "goal": "viral",
-      "goal_label": "Вирал / Охваты",
-      "niches": ["beauty", "it", "experts"],
-      "niche_label": "Товарка и IT",
-      "duration": "90s",
-      "tagline": "Полноценная мини-серия с сюжетом, несколькими сценами и музыкой.",
-      "how_it_works": [
-        "Многосценовая драматургия с постоянным маскотом и закрученным сюжетом.",
-        "Формат длинного удержания: аудитория смотрит до развязки и ждёт следующую серию."
-      ],
-      "tech": "Мультишот Veo 3.1 + Саунд-дизайн + Голос",
-      "factory_fit": "Флагманский бренд-сериал на 10+ эпизодов",
-      "turnaround": "3-5 дней",
-      "price_client": null,
-      "price_cost": "~$10-18 за серию",
-      "video": "videos/12_ep01_big_boss.mp4",
-      "poster": "posters/12_ep01_big_boss.jpg"
-    },
-    {
-      "id": "13_ep02_sklad_master",
-      "title": "3D-серия №2: «Гуанчжоу слезам не верит»",
-      "format": "series",
-      "format_label": "AI-Сериал",
-      "goal": "viral",
-      "goal_label": "Вирал / Охваты",
-      "niches": ["beauty", "auto"],
-      "niche_label": "Товарка и Логистика",
-      "duration": "87s",
-      "tagline": "Сериал про карго и бизнес с титрами и кинематографичным звуком.",
-      "how_it_works": [
-        "Реальные боли предпринимателей в лёгкой комедийной 3D-упаковке.",
-        "Готовый образец того, как нативно продавать B2B-услуги через историю."
-      ],
-      "tech": "3D-сериал + Netflix-звук + Титры",
-      "factory_fit": "Бренд-сериал под нишу бизнеса и логистики",
-      "turnaround": "3-5 дней",
-      "price_client": null,
-      "price_cost": "~$10-18 за серию",
-      "video": "videos/13_ep02_sklad_master.mp4",
-      "poster": "posters/13_ep02_sklad_master.jpg"
-    },
-    {
-      "id": "14_ep03_parkovka",
-      "title": "3D-серия №3: «Парковка» (сплит-экран)",
-      "format": "series",
-      "format_label": "AI-Сериал",
-      "goal": "viral",
-      "goal_label": "Вирал / Охваты",
-      "niches": ["auto", "beauty", "experts"],
-      "niche_label": "Универсальный формат",
-      "duration": "62s",
-      "tagline": "Динамичный диалог двух героев на разделённом экране с субтитрами.",
-      "how_it_works": [
-        "Сплит-экран сразу создаёт конфликт и диалог без лишних вступлений.",
-        "Крупные субтитры в нижней зоне читаются даже без звука в ленте."
-      ],
-      "tech": "Сплит-монтаж + Face-lock + Кинетик-титры",
-      "factory_fit": "Масштабируется на десятки бытовых и бизнес-конфликтов",
-      "turnaround": "3-4 дня",
-      "price_client": null,
-      "price_cost": "~$8-15 за серию",
-      "video": "videos/14_ep03_parkovka.mp4",
-      "poster": "posters/14_ep03_parkovka.jpg"
-    },
-    {
-      "id": "15_dopamine_series",
-      "title": "Мини-сериал «Дофамин» (1/4)",
-      "format": "series",
-      "format_label": "AI-Сериал",
-      "goal": "trust",
-      "goal_label": "Доверие / Кейс",
-      "niches": ["experts"],
-      "niche_label": "Эксперты и Здоровье",
-      "duration": "28s",
-      "tagline": "Обучающий микро-сериал: верхняя плашка номера серии плюс сюжет.",
-      "how_it_works": [
-        "Плашка «Серия 1/4» в шапке мотивирует досмотреть и перейти в профиль за 2-й серией.",
-        "Переводит сложную тему эксперта в простой визуальный сценарий на 30 секунд."
-      ],
-      "tech": "Series Engine + Плашка серии + Озвучка",
-      "factory_fit": "Пакет сериалов для онлайн-школ и экспертов",
-      "turnaround": "1-2 дня",
-      "price_client": null,
-      "price_cost": "~$3-6 за эпизод",
-      "video": "videos/15_dopamine_series.mp4",
-      "poster": "posters/15_dopamine_series.jpg"
-    },
-    {
       "id": "03_photoreal_perfume",
       "title": "Глянец без съёмок (парфюм)",
       "format": "photoreal",
       "format_label": "Фотореал",
       "goal": "offer",
       "goal_label": "Прямой оффер",
-      "niches": ["beauty"],
+      "niches": [
+        "beauty"
+      ],
       "niche_label": "Бьюти и Товарка",
       "duration": "8s",
       "tagline": "Крупный план, живые эмоции и ваш продукт в кадре.",
@@ -216,7 +180,10 @@
       "format_label": "Фотореал",
       "goal": "trust",
       "goal_label": "Доверие / Кейс",
-      "niches": ["beauty", "auto"],
+      "niches": [
+        "beauty",
+        "auto"
+      ],
       "niche_label": "Бьюти и Офлайн",
       "duration": "10s",
       "tagline": "Лакшери-эстетика бренда, которую путают с живой камерой.",
@@ -233,36 +200,15 @@
       "poster": "posters/04_photoreal_boutique.jpg"
     },
     {
-      "id": "16_drone_canton",
-      "title": "Киношный дрон-пролёт (ночь)",
-      "format": "photoreal",
-      "format_label": "Фотореал",
-      "goal": "viral",
-      "goal_label": "Вирал / Охваты",
-      "niches": ["auto", "beauty", "it"],
-      "niche_label": "Тревел и Бизнес",
-      "duration": "12s",
-      "tagline": "Масштабная ночная сцена с дроном и героями в мегаполисе.",
-      "how_it_works": [
-        "Визуальный масштаб дорогой продакшн-съёмки в мегаполисе за копейки.",
-        "Работает как цепляющий B-roll или заход для тревел/логистики/недвижимости."
-      ],
-      "tech": "Veo 3.1 Cinema + Ночной свет",
-      "factory_fit": "Любая локация мира под задачу клиента",
-      "turnaround": "1 день",
-      "price_client": null,
-      "price_cost": "~$2-4 за ролик",
-      "video": "videos/16_drone_canton.mp4",
-      "poster": "posters/16_drone_canton.jpg"
-    },
-    {
       "id": "05_ui_service_offer",
       "title": "Оффер сервиса за 15 сек",
       "format": "ui",
       "format_label": "Продуктовый UI",
       "goal": "offer",
       "goal_label": "Прямой оффер",
-      "niches": ["it"],
+      "niches": [
+        "it"
+      ],
       "niche_label": "IT и Сервисы",
       "duration": "15s",
       "tagline": "Персонаж плюс понятная плашка интерфейса и призыв к действию.",
@@ -285,7 +231,10 @@
       "format_label": "Продуктовый UI",
       "goal": "trust",
       "goal_label": "Доверие / Кейс",
-      "niches": ["it", "experts"],
+      "niches": [
+        "it",
+        "experts"
+      ],
       "niche_label": "IT и Сервисы",
       "duration": "15s",
       "tagline": "Наглядная механика сервиса и сценариев без скучных скринкастов.",
@@ -302,59 +251,16 @@
       "poster": "posters/06_ui_app_flow.jpg"
     },
     {
-      "id": "17_pintopay_tourism",
-      "title": "Персонаж-стикер + сторителл",
-      "format": "ui",
-      "format_label": "Продуктовый UI",
-      "goal": "offer",
-      "goal_label": "Прямой оффер",
-      "niches": ["it", "beauty"],
-      "niche_label": "Сервисы и Тревел",
-      "duration": "35s",
-      "tagline": "Иллюстрация-персонаж, иконки и плавный визуальный сценарий.",
-      "how_it_works": [
-        "Мягкая журнальная подача с лёгкой анимацией иконок и чистым фоном.",
-        "Объясняет выгоду сервиса или оффера простыми визуальными метафорами."
-      ],
-      "tech": "Remotion-сборка + Стикер-графика + Звук",
-      "factory_fit": "Подходит для финтеха, тревел и мобильных аппов",
-      "turnaround": "2 дня",
-      "price_client": null,
-      "price_cost": "~$3-6 за ролик",
-      "video": "videos/17_pintopay_tourism.mp4",
-      "poster": "posters/17_pintopay_tourism.jpg"
-    },
-    {
-      "id": "07_avatar_lipsync_en",
-      "title": "Липсинк на английском (США)",
-      "format": "avatar",
-      "format_label": "Аватар и Эксперт",
-      "goal": "trust",
-      "goal_label": "Доверие / Кейс",
-      "niches": ["beauty", "experts", "it"],
-      "niche_label": "Зарубежка и Товарка",
-      "duration": "31s",
-      "tagline": "Живой обзор с точным липсинком и титрами под рынок США.",
-      "how_it_works": [
-        "Сохраняется тембр и харизма спикера, но речь и субтитры звучат на нативном английском.",
-        "Готовое решение для запуска сетки аккаунтов под US/Tier-1 аудиторию."
-      ],
-      "tech": "Omni + SeedVC голос + Apple-титры",
-      "factory_fit": "Перевод RU-контента на любые языки на потоке",
-      "turnaround": "2 дня",
-      "price_client": null,
-      "price_cost": "~$4-7 за ролик",
-      "video": "videos/07_avatar_lipsync_en.mp4",
-      "poster": "posters/07_avatar_lipsync_en.jpg"
-    },
-    {
       "id": "08_avatar_podcast",
       "title": "AI-подкаст с экспертом (муж.)",
       "format": "avatar",
       "format_label": "Аватар и Эксперт",
       "goal": "trust",
       "goal_label": "Доверие / Кейс",
-      "niches": ["experts", "auto"],
+      "niches": [
+        "experts",
+        "auto"
+      ],
       "niche_label": "Эксперты и Услуги",
       "duration": "15s",
       "tagline": "Реалистичный спикер у студийного микрофона без выезда на запись.",
@@ -371,128 +277,16 @@
       "poster": "posters/08_avatar_podcast.jpg"
     },
     {
-      "id": "18_expert_docu",
-      "title": "Эксперт-подкаст + титры (жен.)",
-      "format": "avatar",
-      "format_label": "Аватар и Эксперт",
-      "goal": "trust",
-      "goal_label": "Доверие / Кейс",
-      "niches": ["experts", "beauty"],
-      "niche_label": "Эксперты и Консалтинг",
-      "duration": "38s",
-      "tagline": "Длинный экспертный монолог в студии с динамичными субтитрами.",
-      "how_it_works": [
-        "Имитирует полноценную подкаст-студию с тёплым светом и живой мимикой.",
-        "Формат для глубокого раскрытия болей и прогрева в директ."
-      ],
-      "tech": "Студийный аватар + Кинетик-субтитры",
-      "factory_fit": "Регулярная экспертная сетка без съёмочных смен",
-      "turnaround": "2 дня",
-      "price_client": null,
-      "price_cost": "~$3-6 за ролик",
-      "video": "videos/18_expert_docu.mp4",
-      "poster": "posters/18_expert_docu.jpg"
-    },
-    {
-      "id": "19_talk_stage_clip",
-      "title": "Нарезка со сцены + B-roll",
-      "format": "avatar",
-      "format_label": "Аватар и Эксперт",
-      "goal": "trust",
-      "goal_label": "Доверие / Кейс",
-      "niches": ["experts", "it"],
-      "niche_label": "Эксперты и Спикеры",
-      "duration": "55s",
-      "tagline": "Живое выступление со звуком, субтитрами и динамичными вставками.",
-      "how_it_works": [
-        "Берётся 1 живой исходник с конференции или вебинара и режется на 10+ плотных рилс.",
-        "Авто-субтитры, зум-акценты и перебивки держат внимание до финала."
-      ],
-      "tech": "Авто-нарезка + Зум + Титры",
-      "factory_fit": "Конвейер рилс из одного выступления или созвона",
-      "turnaround": "1-2 дня",
-      "price_client": null,
-      "price_cost": "~$1-2 за нарезку",
-      "video": "videos/19_talk_stage_clip.mp4",
-      "poster": "posters/19_talk_stage_clip.jpg"
-    },
-    {
-      "id": "20_rudenko_expert",
-      "title": "Упаковка эксперта (B-roll + текст)",
-      "format": "avatar",
-      "format_label": "Аватар и Эксперт",
-      "goal": "viral",
-      "goal_label": "Вирал / Охваты",
-      "niches": ["experts", "beauty"],
-      "niche_label": "Эксперты и Нутрициология",
-      "duration": "8s",
-      "tagline": "Быстрый виральный рилс: сочная картинка плюс острый текст на экране.",
-      "how_it_works": [
-        "Короткий текстовый хук провоцирует репосты и сохранения в первые секунды.",
-        "Отлично перерабатывает базу знаний эксперта в ежедневный трафик."
-      ],
-      "tech": "Массовый генератор Reels + Текст-хуки",
-      "factory_fit": "Можно выпускать пачками по 30-100 роликов в месяц",
-      "turnaround": "1 день",
-      "price_client": null,
-      "price_cost": "~$1-2 за ролик",
-      "video": "videos/20_rudenko_expert.mp4",
-      "poster": "posters/20_rudenko_expert.jpg"
-    },
-    {
-      "id": "21_vox_netflix",
-      "title": "VOX-документалка: «Netflix vs Blockbuster»",
-      "format": "vox",
-      "format_label": "VOX-коллаж",
-      "goal": "viral",
-      "goal_label": "Вирал / Охваты",
-      "niches": ["it", "experts"],
-      "niche_label": "Бизнес и Маркетинг",
-      "duration": "30s",
-      "tagline": "Журнальный фотоколлаж в рамке с вырезками, титрами и историей бренда.",
-      "how_it_works": [
-        "Высокий статус и эстетика западного медиа-продакшна в стиле YouTube VOX.",
-        "Сложные бизнес-сюжеты смотрятся на одном дыхании и собирают закладки."
-      ],
-      "tech": "Vox Collage Engine + Фотореал + Звук",
-      "factory_fit": "Автоматическая сборка историй брендов и разборов",
-      "turnaround": "2-3 дня",
-      "price_client": null,
-      "price_cost": "~$4-7 за ролик",
-      "video": "videos/21_vox_netflix.mp4",
-      "poster": "posters/21_vox_netflix.jpg"
-    },
-    {
-      "id": "22_vox_customs",
-      "title": "VOX-коллаж под бизнес-кейс",
-      "format": "vox",
-      "format_label": "VOX-коллаж",
-      "goal": "trust",
-      "goal_label": "Доверие / Кейс",
-      "niches": ["auto", "it", "experts"],
-      "niche_label": "Логистика и B2B",
-      "duration": "13s",
-      "tagline": "Документальная драматизация острой боли («20 млн зависли на таможне»).",
-      "how_it_works": [
-        "Маркерная подсветка ключевых цифр и стилизованная вырезка контейнера.",
-        "С первого кадра цепляет целевого предпринимателя из нужной отрасли."
-      ],
-      "tech": "VCME Коллаж + Анимация вырезок + SFX",
-      "factory_fit": "Упаковка жёстких B2B-кейсов без съёмки",
-      "turnaround": "1-2 дня",
-      "price_client": null,
-      "price_cost": "~$3-5 за ролик",
-      "video": "videos/22_vox_customs.mp4",
-      "poster": "posters/22_vox_customs.jpg"
-    },
-    {
       "id": "09_motion_case_3m",
       "title": "Кейс в цифрах: 3М vs 50к",
       "format": "motion",
       "format_label": "Моушн и Графика",
       "goal": "trust",
       "goal_label": "Доверие / Кейс",
-      "niches": ["auto", "experts"],
+      "niches": [
+        "auto",
+        "experts"
+      ],
       "niche_label": "Авто и Услуги",
       "duration": "56s",
       "tagline": "Разбор реальной экономии в деньгах с чистой графикой и аватаром.",
@@ -515,7 +309,10 @@
       "format_label": "Моушн и Графика",
       "goal": "offer",
       "goal_label": "Прямой оффер",
-      "niches": ["it", "experts"],
+      "niches": [
+        "it",
+        "experts"
+      ],
       "niche_label": "IT и Консалтинг",
       "duration": "49s",
       "tagline": "Гибрид живой съёмки устройств, инфографики и быстрого монтажа.",
@@ -530,52 +327,6 @@
       "price_cost": "~$3-5 за ролик",
       "video": "videos/10_hybrid_farm_reel.mp4",
       "poster": "posters/10_hybrid_farm_reel.jpg"
-    },
-    {
-      "id": "23_pronin_template_c",
-      "title": "Код-моушн + саунд-дизайн",
-      "format": "motion",
-      "format_label": "Моушн и Графика",
-      "goal": "offer",
-      "goal_label": "Прямой оффер",
-      "niches": ["it", "experts"],
-      "niche_label": "Агентства и IT",
-      "duration": "23s",
-      "tagline": "Чёткая UI-анимация на коде (шестерёнки, карточки, голос и SFX).",
-      "how_it_works": [
-        "Программируемый шаблон: достаточно сменить текст и цифры в конфиге.",
-        "Премиальная визуальная чистота, как у топовых диджитал-студий."
-      ],
-      "tech": "Remotion-код + Персонаж + Саунд-дизайн",
-      "factory_fit": "Массовая генерация по шаблонам кода за минуты",
-      "turnaround": "1-2 дня",
-      "price_client": null,
-      "price_cost": "~$2-4 за ролик",
-      "video": "videos/23_pronin_template_c.mp4",
-      "poster": "posters/23_pronin_template_c.jpg"
-    },
-    {
-      "id": "24_trinity_motion",
-      "title": "Кинетическая типографика (+500к)",
-      "format": "motion",
-      "format_label": "Моушн и Графика",
-      "goal": "trust",
-      "goal_label": "Доверие / Кейс",
-      "niches": ["experts", "it"],
-      "niche_label": "Эксперты и Инфобизнес",
-      "duration": "43s",
-      "tagline": "Плавный 3D-холст с переключателями, цифрами и персонажем.",
-      "how_it_works": [
-        "Непрерывная камера удерживает взгляд: слова, переключатели и суммы оживают в такт речи.",
-        "Сделано на движке кода, без ручной сборки каждого кадра в After Effects."
-      ],
-      "tech": "Continuous Canvas Remotion + Озвучка",
-      "factory_fit": "Премиальные экспертные рилс на автопилоте",
-      "turnaround": "2 дня",
-      "price_client": null,
-      "price_cost": "~$3-5 за ролик",
-      "video": "videos/24_trinity_motion.mp4",
-      "poster": "posters/24_trinity_motion.jpg"
     }
   ]
 }
