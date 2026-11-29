@@ -1,5 +1,5 @@
 {
-  "version": "5.5",
+  "version": "5.6",
   "show_prices": false,
   "cta_username": "preevolution_new",
   "formats": [
@@ -124,6 +124,33 @@
       "poster": "posters/09_motion_case_3m.jpg"
     },
     {
+      "id": "40_gta6_guangzhou_trailer",
+      "title": "GTA 6 в Гуанчжоу: трейлер",
+      "format": "series3d",
+      "format_label": "3D-Сюжеты",
+      "goal": "reach",
+      "goal_label": "Охват и Удержание",
+      "markets": [
+        "flagship",
+        "ru"
+      ],
+      "niche_label": "Тревел и Китай",
+      "lang": "RU",
+      "duration": "18s",
+      "tagline": "Закатный неон, спорткар и 3D-персонажи в динамике трейлера GTA 6.",
+      "how_it_works": [
+        "Быстрая нарезка по 1.8 секунды в узнаваемой эстетике GTA 6 пробивает баннерную слепоту с первого кадра.",
+        "Знакомый игровой код удерживает до финала и работает как вирусный заход на бренд или продукт."
+      ],
+      "tech": "Veo 3.1 + Character Lock + Монтаж в ритм",
+      "factory_fit": "Вирусный 3D-трейлер под охваты и запоминание бренда",
+      "turnaround": "2 дня",
+      "price_client": null,
+      "price_cost": "~-7 за ролик",
+      "video": "videos/40_gta6_guangzhou_trailer.mp4",
+      "poster": "posters/40_gta6_guangzhou_trailer.jpg"
+    },
+    {
       "id": "08_avatar_podcast",
       "title": "AI-дубляж: английский за 5 секунд",
       "format": "photoreal",
@@ -230,6 +257,33 @@
       "price_cost": "~$2-4 за ролик",
       "video": "videos/06_ui_app_flow.mp4",
       "poster": "posters/06_ui_app_flow.jpg"
+    },
+    {
+      "id": "41_gta_debosh_trailer",
+      "title": "Дебош по-китайски: GTA-трейлер",
+      "format": "series3d",
+      "format_label": "3D-Сюжеты",
+      "goal": "reach",
+      "goal_label": "Охват и Удержание",
+      "markets": [
+        "stream",
+        "ru"
+      ],
+      "niche_label": "Тревел и Китай",
+      "lang": "RU",
+      "duration": "26s",
+      "tagline": "Ночной хаос в стиле GTA с переводом в реальные штрафы и правила Китая.",
+      "how_it_works": [
+        "Абсурдный экшен с полицейским прожектором, салютом и депортацией даёт высокий досмотр и репосты.",
+        "Через развлекательный крючок ролик мягко заводит зрителя в полезную тему и подписку на сервис."
+      ],
+      "tech": "Veo 3.1 + 3D-маскот + Кинетические титры",
+      "factory_fit": "Поточный 3D-экшен для УБТ-сеток и нативного трафика",
+      "turnaround": "2 дня",
+      "price_client": null,
+      "price_cost": "~-7 за ролик",
+      "video": "videos/41_gta_debosh_trailer.mp4",
+      "poster": "posters/41_gta_debosh_trailer.jpg"
     },
     {
       "id": "23_natalia_bile_3d_bars",
@@ -419,6 +473,33 @@
       "price_cost": "~$1-3 за ролик",
       "video": "videos/25_natalia_gluten_cards.mp4",
       "poster": "posters/25_natalia_gluten_cards.jpg"
+    },
+    {
+      "id": "42_elevator_penthouse_parody",
+      "title": "Лифт в пентхаус: 3D-пародия",
+      "format": "series3d",
+      "format_label": "3D-Сюжеты",
+      "goal": "reach",
+      "goal_label": "Охват и Удержание",
+      "markets": [
+        "stream",
+        "ru"
+      ],
+      "niche_label": "Тревел и Сервисы",
+      "lang": "RU",
+      "duration": "36s",
+      "tagline": "Ремейк вирусного скетча в лифте, где курьер едет выше всех в пентхаус.",
+      "how_it_works": [
+        "Готовая вирусная драматургия про статус и неожиданный поворот удерживает внимание до самой развязки.",
+        "Замена живых актёров на 3D-маскота позволяет стабильно штамповать проверенные форматы без съёмок."
+      ],
+      "tech": "Veo 3.1 + Character Lock + Адаптация референса",
+      "factory_fit": "Поточная адаптация вирусных скетчей под маскота бренда",
+      "turnaround": "2 дня",
+      "price_client": null,
+      "price_cost": "~-7 за ролик",
+      "video": "videos/42_elevator_penthouse_parody.mp4",
+      "poster": "posters/42_elevator_penthouse_parody.jpg"
     },
     {
       "id": "39_broll_volcano_relations",
