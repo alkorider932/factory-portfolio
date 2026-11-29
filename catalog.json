@@ -1,5 +1,5 @@
 {
-  "version": "5.3",
+  "version": "5.4",
   "show_prices": false,
   "cta_username": "preevolution_new",
   "formats": [
@@ -97,85 +97,31 @@
       "poster": "posters/38_arneis_panther_charter.jpg"
     },
     {
-      "id": "01_gta_sketch",
-      "title": "GTA-скетч: прыжок панды",
-      "format": "series3d",
-      "format_label": "3D-Сюжеты",
-      "goal": "reach",
-      "goal_label": "Охват и Удержание",
-      "markets": [
-        "stream",
-        "en"
-      ],
-      "niche_label": "Медиа и Сетки",
-      "lang": "EN",
-      "duration": "12s",
-      "tagline": "3D-маскот прыгает на такси в 1-ю секунду и рубит скролл ленты.",
-      "how_it_works": [
-        "Прыжок с крыши на трассу в первую секунду ломает шаблон ленты и держит взгляд без раскачки.",
-        "Знакомый визуальный код GTA и английская озвучка дают дешёвый вход в холодные US-сетки аккаунтов."
-      ],
-      "tech": "Veo 3.1 + Звуковой дизайн",
-      "factory_fit": "Ставится на поток и размножается через uniq.sh",
-      "turnaround": "1-2 дня",
-      "price_client": null,
-      "price_cost": "~$2-4 за ролик",
-      "video": "videos/01_gta_sketch.mp4",
-      "poster": "posters/01_gta_sketch.jpg"
-    },
-    {
-      "id": "06_ui_app_flow",
-      "title": "UI-оффер: оплата сервисов",
+      "id": "09_motion_case_3m",
+      "title": "Кейс: 50к против 3 миллионов",
       "format": "uimotion",
       "format_label": "UI-Моушн",
-      "goal": "offer",
-      "goal_label": "Прямой оффер и Лиды",
-      "markets": [
-        "stream",
-        "ru"
-      ],
-      "niche_label": "Финтех и SaaS",
-      "lang": "RU",
-      "duration": "15s",
-      "tagline": "Иконки ChatGPT и Spotify плюс карта в кадре ведут за бонусом $10.",
-      "how_it_works": [
-        "Летающие логотипы ChatGPT, Claude и Spotify с первой секунды цепляют тех, у кого не проходят оплаты из РФ.",
-        "Ясная связка «иконки сервисов -> карта -> бонус $10» за 15 секунд переводит зрителя в бот @pintopaybot без лишних шагов."
-      ],
-      "tech": "Гибрид 3D + Продуктовая графика",
-      "factory_fit": "Легко адаптируется под любой бот, SaaS или воронку",
-      "turnaround": "1-2 дня",
-      "price_client": null,
-      "price_cost": "~$2-4 за ролик",
-      "video": "videos/06_ui_app_flow.mp4",
-      "poster": "posters/06_ui_app_flow.jpg"
-    },
-    {
-      "id": "08_avatar_podcast",
-      "title": "AI-дубляж: английский за 5 секунд",
-      "format": "photoreal",
-      "format_label": "AI-Фотореал",
       "goal": "trust",
       "goal_label": "Доверие и Кейсы",
       "markets": [
-        "stream",
-        "en"
+        "flagship",
+        "ru"
       ],
-      "niche_label": "Эксперты и Сетки",
-      "lang": "EN",
-      "duration": "15s",
-      "tagline": "Русский спикер говорит на чистом английском с точным липсинком.",
+      "niche_label": "IT и Автобизнес",
+      "lang": "RU",
+      "duration": "56s",
+      "tagline": "Спикер и графики: как дилер вырастил трафик в 5 раз без Директа.",
       "how_it_works": [
-        "Сама фраза спикера про английский за 5 секунд прямо в кадре продаёт технологию клонирования голоса и мимики.",
-        "Студийный свет и микрофон позволяют вывести русскоязычного эксперта на сетки США без пересъёмок и акцента."
+        "Вилка цен «3 000 000 Р или 50 000 Р» на первом кадре бьёт в бюджетную боль собственников и маркетологов.",
+        "Цифры по 20 000 авто в 40 городах и связке с 1С на графиках снимают скепсис перед продажей IT-внедрения."
       ],
-      "tech": "Студийный аватар + Липсинк",
-      "factory_fit": "Поток 30 роликов без участия живого спикера",
-      "turnaround": "1 день",
+      "tech": "Remotion-графика + 3D-аватар + Озвучка",
+      "factory_fit": "Упаковка твёрдых кейсов и цифр для ниш B2C/B2B",
+      "turnaround": "2-3 дня",
       "price_client": null,
-      "price_cost": "~$2-4 за ролик",
-      "video": "videos/08_avatar_podcast.mp4",
-      "poster": "posters/08_avatar_podcast.jpg"
+      "price_cost": "~$3-6 за ролик",
+      "video": "videos/09_motion_case_3m.mp4",
+      "poster": "posters/09_motion_case_3m.jpg"
     },
     {
       "id": "10_hybrid_farm_reel",
@@ -205,220 +151,85 @@
       "poster": "posters/10_hybrid_farm_reel.jpg"
     },
     {
-      "id": "09_motion_case_3m",
-      "title": "Кейс: 50к против 3 миллионов",
-      "format": "uimotion",
-      "format_label": "UI-Моушн",
-      "goal": "trust",
-      "goal_label": "Доверие и Кейсы",
-      "markets": [
-        "flagship",
-        "ru"
-      ],
-      "niche_label": "IT и Автобизнес",
-      "lang": "RU",
-      "duration": "56s",
-      "tagline": "Спикер и графики: как дилер вырастил трафик в 5 раз без Директа.",
-      "how_it_works": [
-        "Вилка цен «3 000 000 Р или 50 000 Р» на первом кадре бьёт в бюджетную боль собственников и маркетологов.",
-        "Цифры по 20 000 авто в 40 городах и связке с 1С на графиках снимают скепсис перед продажей IT-внедрения."
-      ],
-      "tech": "Remotion-графика + 3D-аватар + Озвучка",
-      "factory_fit": "Упаковка твёрдых кейсов и цифр для ниш B2C/B2B",
-      "turnaround": "2-3 дня",
-      "price_client": null,
-      "price_cost": "~$3-6 за ролик",
-      "video": "videos/09_motion_case_3m.mp4",
-      "poster": "posters/09_motion_case_3m.jpg"
-    },
-    {
-      "id": "13_remade_wool_ikea",
-      "title": "Войлочный разбор: эффект IKEA",
-      "format": "series3d",
-      "format_label": "3D-Сюжеты",
-      "goal": "trust",
-      "goal_label": "Доверие и Кейсы",
-      "markets": [
-        "flagship",
-        "en"
-      ],
-      "niche_label": "Агентства и Эксперты",
-      "lang": "EN",
-      "duration": "31s",
-      "tagline": "Психология наценки x5 через кукольный стоп-моушн на английском.",
-      "how_it_works": [
-        "Тезис «клиент ценит продукт в 5 раз выше, когда собирает сам» забирает внимание с первых 3 секунд.",
-        "Тактильная шерстяная фактура выделяет рубрику среди пластикового ИИ-видео и заходит на аудиторию США (кейс ReMade)."
-      ],
-      "tech": "Veo 3.1 + Консистентный персонаж + Титры",
-      "factory_fit": "Регулярная рубрика разборов для экспертов и брендов",
-      "turnaround": "2-3 дня",
-      "price_client": null,
-      "price_cost": "~$3-6 за ролик",
-      "video": "videos/13_remade_wool_ikea.mp4",
-      "poster": "posters/13_remade_wool_ikea.jpg"
-    },
-    {
-      "id": "19_vladimir_20m_containers",
-      "title": "Таможня: спасение груза на 20М",
-      "format": "uimotion",
-      "format_label": "UI-Моушн",
-      "goal": "trust",
-      "goal_label": "Доверие и Кейсы",
-      "markets": [
-        "flagship",
-        "ru"
-      ],
-      "niche_label": "Логистика и ВЭД",
-      "lang": "RU",
-      "duration": "28s",
-      "tagline": "Разбор застрявших контейнеров с плашками сроков и нулём штрафов.",
-      "how_it_works": [
-        "Первая фраза «20 миллионов рублей зависли на таможне» сразу останавливает импортёров, знакомых с простоем.",
-        "Динамические штампы «0 Р штрафов» и «Выпуск разрешён» поверх карты маршрута фиксируют результат за 12 дней (кейс Arneis)."
-      ],
-      "tech": "Remotion Swiss Grid + UI-алерты + 3D-аватар",
-      "factory_fit": "Продающие кейсы спасения груза и денег клиента",
-      "turnaround": "2-3 дня",
-      "price_client": null,
-      "price_cost": "~$3-6 за ролик",
-      "video": "videos/19_vladimir_20m_containers.mp4",
-      "poster": "posters/19_vladimir_20m_containers.jpg"
-    },
-    {
-      "id": "34_pronin_ai_bot_vs_mgr",
-      "title": "Экономика продаж: бот против живого",
-      "format": "uimotion",
-      "format_label": "UI-Моушн",
-      "goal": "trust",
-      "goal_label": "Доверие и Кейсы",
-      "markets": [
-        "flagship",
-        "ru"
-      ],
-      "niche_label": "B2B и Интеграторы",
-      "lang": "RU",
-      "duration": "51s",
-      "tagline": "Честный расчёт на экране iPhone: когда ИИ-бот сливает выручку.",
-      "how_it_works": [
-        "Контринтуитивный хук «я отговариваю клиентов ставить ИИ-бота» с первых секунд вызывает доверие у собственников.",
-        "Анимация переписки и порога окупаемости от сотен заявок отсекает мелких лидов и греет крупных клиентов на 1С."
-      ],
-      "tech": "Pronin Motion MCP + Remotion + Диктор",
-      "factory_fit": "Продающие B2B-разборы для IT-решений и автоматизации",
-      "turnaround": "2-3 дня",
-      "price_client": null,
-      "price_cost": "~$4-7 за ролик",
-      "video": "videos/34_pronin_ai_bot_vs_mgr.mp4",
-      "poster": "posters/34_pronin_ai_bot_vs_mgr.jpg"
-    },
-    {
-      "id": "39_broll_volcano_relations",
-      "title": "Лайф-B-Roll: тезис на фактуре",
-      "format": "livebroll",
-      "format_label": "Живой B-Roll",
-      "goal": "reach",
-      "goal_label": "Охват и Удержание",
-      "markets": [
-        "stream",
-        "ru"
-      ],
-      "niche_label": "Личный бренд",
-      "lang": "RU",
-      "duration": "8s",
-      "tagline": "Живой кадр у вулкана и спорный тезис в небе запускают дискуссию.",
-      "how_it_works": [
-        "Глубокий живой план с вулканом Агунг задаёт масштаб автора, а крупный текст в небе читается за 4 секунды.",
-        "Самый быстрый формат для сетки: один проход с телефоном на фактурной локации даёт базу под 100 тезисов на месяц."
-      ],
-      "tech": "Live B-Roll + Smart Sky Layout + Тренд-звук",
-      "factory_fit": "Конвейер 30-100+ роликов в месяц с автоматической заменой хуков и текстов",
-      "turnaround": "1 день",
-      "price_client": null,
-      "price_cost": "~$1-2 за ролик",
-      "video": "videos/39_broll_volcano_relations.mp4",
-      "poster": "posters/39_broll_volcano_relations.jpg"
-    },
-    {
-      "id": "03_photoreal_perfume",
-      "title": "AI-фотореал: флакон в кадре",
+      "id": "08_avatar_podcast",
+      "title": "AI-дубляж: английский за 5 секунд",
       "format": "photoreal",
       "format_label": "AI-Фотореал",
-      "goal": "reach",
-      "goal_label": "Охват и Удержание",
+      "goal": "trust",
+      "goal_label": "Доверие и Кейсы",
       "markets": [
         "stream",
-        "ru"
-      ],
-      "niche_label": "E-com и Бьюти",
-      "lang": "RU",
-      "duration": "8s",
-      "tagline": "Реальный товар в руках фотореал-актёров без затрат на продакшн.",
-      "how_it_works": [
-        "Крупный план кожи, света и реального стекла флакона заменяет выездную съёмку с моделями и студией.",
-        "Восьмисекундный формат под трек работает как товарная витрина для сеток бьюти и предметного e-com."
-      ],
-      "tech": "Фото-референс товара + Veo 3.1",
-      "factory_fit": "Идеально для товарного потока и тестов офферов",
-      "turnaround": "1 день",
-      "price_client": null,
-      "price_cost": "~$2-3 за шот",
-      "video": "videos/03_photoreal_perfume.mp4",
-      "poster": "posters/03_photoreal_perfume.jpg"
-    },
-    {
-      "id": "16_remade_isometric_marble",
-      "title": "3D-диорама: лабиринт и золото",
-      "format": "series3d",
-      "format_label": "3D-Сюжеты",
-      "goal": "reach",
-      "goal_label": "Охват и Удержание",
-      "markets": [
-        "flagship",
         "en"
       ],
-      "niche_label": "Агентства и Медиа",
+      "niche_label": "Эксперты и Сетки",
       "lang": "EN",
-      "duration": "30s",
-      "tagline": "Физика золотых шаров в 3D-лабиринте держит взгляд все 30 секунд.",
+      "duration": "15s",
+      "tagline": "Русский спикер говорит на чистом английском с точным липсинком.",
       "how_it_works": [
-        "Движение золотых шаров по ступеням работает как визуальный магнит, пока диктор вскрывает усталость от шума.",
-        "Сам кадр доказывает тезис озвучки про чистую геометрию и продаёт вкус студии ReMade без прямых продаж в лоб."
+        "Сама фраза спикера про английский за 5 секунд прямо в кадре продаёт технологию клонирования голоса и мимики.",
+        "Студийный свет и микрофон позволяют вывести русскоязычного эксперта на сетки США без пересъёмок и акцента."
       ],
-      "tech": "Photoreal 3D Physics VEO + Диктор",
-      "factory_fit": "Фоновый или имиджевый видеоряд под высокий чек",
-      "turnaround": "2 дня",
+      "tech": "Студийный аватар + Липсинк",
+      "factory_fit": "Поток 30 роликов без участия живого спикера",
+      "turnaround": "1 день",
       "price_client": null,
-      "price_cost": "~$3-5 за ролик",
-      "video": "videos/16_remade_isometric_marble.mp4",
-      "poster": "posters/16_remade_isometric_marble.jpg"
+      "price_cost": "~$2-4 за ролик",
+      "video": "videos/08_avatar_podcast.mp4",
+      "poster": "posters/08_avatar_podcast.jpg"
     },
     {
-      "id": "02_series_sklad",
-      "title": "3D-сериал: драма на складе",
+      "id": "06_ui_app_flow",
+      "title": "UI-оффер: оплата сервисов",
+      "format": "uimotion",
+      "format_label": "UI-Моушн",
+      "goal": "offer",
+      "goal_label": "Прямой оффер и Лиды",
+      "markets": [
+        "stream",
+        "ru"
+      ],
+      "niche_label": "Финтех и SaaS",
+      "lang": "RU",
+      "duration": "15s",
+      "tagline": "Иконки ChatGPT и Spotify плюс карта в кадре ведут за бонусом $10.",
+      "how_it_works": [
+        "Летающие логотипы ChatGPT, Claude и Spotify с первой секунды цепляют тех, у кого не проходят оплаты из РФ.",
+        "Ясная связка «иконки сервисов -> карта -> бонус $10» за 15 секунд переводит зрителя в бот @pintopaybot без лишних шагов."
+      ],
+      "tech": "Гибрид 3D + Продуктовая графика",
+      "factory_fit": "Легко адаптируется под любой бот, SaaS или воронку",
+      "turnaround": "1-2 дня",
+      "price_client": null,
+      "price_cost": "~$2-4 за ролик",
+      "video": "videos/06_ui_app_flow.mp4",
+      "poster": "posters/06_ui_app_flow.jpg"
+    },
+    {
+      "id": "01_gta_sketch",
+      "title": "GTA-скетч: прыжок панды",
       "format": "series3d",
       "format_label": "3D-Сюжеты",
       "goal": "reach",
       "goal_label": "Охват и Удержание",
       "markets": [
         "stream",
-        "ru"
+        "en"
       ],
-      "niche_label": "Товарка и Селлеры",
-      "lang": "RU",
-      "duration": "15s",
-      "tagline": "Бытовой конфликт с 1-й фразы втягивает зрителя в сюжет бренда.",
+      "niche_label": "Медиа и Сетки",
+      "lang": "EN",
+      "duration": "12s",
+      "tagline": "3D-маскот прыгает на такси в 1-ю секунду и рубит скролл ленты.",
       "how_it_works": [
-        "Реплика про жену и товар бьёт в любопытство с первой секунды: зритель ждёт развязку сцены.",
-        "Постоянные 3D-герои позволяют выпускать десятки серий вокруг склада и закупок без живых актёров."
+        "Прыжок с крыши на трассу в первую секунду ломает шаблон ленты и держит взгляд без раскачки.",
+        "Знакомый визуальный код GTA и английская озвучка дают дешёвый вход в холодные US-сетки аккаунтов."
       ],
-      "tech": "Face-lock 3D + Озвучка + Титры",
-      "factory_fit": "Серийный формат под подписку 30 видео/мес",
+      "tech": "Veo 3.1 + Звуковой дизайн",
+      "factory_fit": "Ставится на поток и размножается через uniq.sh",
       "turnaround": "1-2 дня",
       "price_client": null,
-      "price_cost": "~$2-5 за эпизод",
-      "video": "videos/02_series_sklad.mp4",
-      "poster": "posters/02_series_sklad.jpg"
+      "price_cost": "~$2-4 за ролик",
+      "video": "videos/01_gta_sketch.mp4",
+      "poster": "posters/01_gta_sketch.jpg"
     },
     {
       "id": "23_natalia_bile_3d_bars",
@@ -448,58 +259,139 @@
       "poster": "posters/23_natalia_bile_3d_bars.jpg"
     },
     {
-      "id": "24_natalia_12plates_grid",
-      "title": "Сетка-светофор: 12 тарелок еды",
-      "format": "infocards",
-      "format_label": "Инфо-сетки",
-      "goal": "reach",
-      "goal_label": "Охват и Удержание",
+      "id": "19_vladimir_20m_containers",
+      "title": "Таможня: спасение груза на 20М",
+      "format": "uimotion",
+      "format_label": "UI-Моушн",
+      "goal": "trust",
+      "goal_label": "Доверие и Кейсы",
       "markets": [
-        "stream",
+        "flagship",
         "ru"
       ],
-      "niche_label": "Эксперты и ЗОЖ",
+      "niche_label": "Логистика и ВЭД",
       "lang": "RU",
-      "duration": "8s",
-      "tagline": "12 блюд с метками «Идеально / Избегать» заставляют жать на паузу.",
+      "duration": "28s",
+      "tagline": "Разбор застрявших контейнеров с плашками сроков и нулём штрафов.",
       "how_it_works": [
-        "Мозг физически не успевает прочитать 12 карточек за 7,5 секунд - зритель пересматривает ролик по 2-3 круга.",
-        "Повторные циклы просмотра и закладки толкают ролик в рекомендации Reels и Shorts без затрат на рекламу."
+        "Первая фраза «20 миллионов рублей зависли на таможне» сразу останавливает импортёров, знакомых с простоем.",
+        "Динамические штампы «0 Р штрафов» и «Выпуск разрешён» поверх карты маршрута фиксируют результат за 12 дней (кейс Arneis)."
       ],
-      "tech": "Grid Comparison Engine + Цветовые маркеры",
-      "factory_fit": "Серийный формат под быстрый набор охватов",
-      "turnaround": "1 день",
+      "tech": "Remotion Swiss Grid + UI-алерты + 3D-аватар",
+      "factory_fit": "Продающие кейсы спасения груза и денег клиента",
+      "turnaround": "2-3 дня",
       "price_client": null,
-      "price_cost": "~$1-3 за ролик",
-      "video": "videos/24_natalia_12plates_grid.mp4",
-      "poster": "posters/24_natalia_12plates_grid.jpg"
+      "price_cost": "~$3-6 за ролик",
+      "video": "videos/19_vladimir_20m_containers.mp4",
+      "poster": "posters/19_vladimir_20m_containers.jpg"
     },
     {
-      "id": "22_natalia_vessels_bars",
-      "title": "Лайф-окно: плашка с подборкой",
-      "format": "livebroll",
-      "format_label": "Живой B-Roll",
+      "id": "13_remade_wool_ikea",
+      "title": "Войлочный разбор: эффект IKEA",
+      "format": "series3d",
+      "format_label": "3D-Сюжеты",
+      "goal": "trust",
+      "goal_label": "Доверие и Кейсы",
+      "markets": [
+        "flagship",
+        "en"
+      ],
+      "niche_label": "Агентства и Эксперты",
+      "lang": "EN",
+      "duration": "31s",
+      "tagline": "Психология наценки x5 через кукольный стоп-моушн на английском.",
+      "how_it_works": [
+        "Тезис «клиент ценит продукт в 5 раз выше, когда собирает сам» забирает внимание с первых 3 секунд.",
+        "Тактильная шерстяная фактура выделяет рубрику среди пластикового ИИ-видео и заходит на аудиторию США (кейс ReMade)."
+      ],
+      "tech": "Veo 3.1 + Консистентный персонаж + Титры",
+      "factory_fit": "Регулярная рубрика разборов для экспертов и брендов",
+      "turnaround": "2-3 дня",
+      "price_client": null,
+      "price_cost": "~$3-6 за ролик",
+      "video": "videos/13_remade_wool_ikea.mp4",
+      "poster": "posters/13_remade_wool_ikea.jpg"
+    },
+    {
+      "id": "03_photoreal_perfume",
+      "title": "AI-фотореал: флакон в кадре",
+      "format": "photoreal",
+      "format_label": "AI-Фотореал",
       "goal": "reach",
       "goal_label": "Охват и Удержание",
       "markets": [
         "stream",
         "ru"
       ],
-      "niche_label": "Эксперты и ЗОЖ",
+      "niche_label": "E-com и Бьюти",
       "lang": "RU",
       "duration": "8s",
-      "tagline": "Живое видео тренировки в рамке и чистый список под сохранения.",
+      "tagline": "Реальный товар в руках фотореал-актёров без затрат на продакшн.",
       "how_it_works": [
-        "Движение на пилатес-реформере цепляет глаз, а статичная белая карточка снизу заставляет нажать на паузу.",
-        "Конвейерный шаблон: за час живой съёмки собирается 50 роликов путём замены текстового списка в нижней плашке."
+        "Крупный план кожи, света и реального стекла флакона заменяет выездную съёмку с моделями и студией.",
+        "Восьмисекундный формат под трек работает как товарная витрина для сеток бьюти и предметного e-com."
       ],
-      "tech": "Remotion 60fps + Live-врезка + Плашка",
-      "factory_fit": "Массовый ежедневный поток по 30 роликов в месяц",
+      "tech": "Фото-референс товара + Veo 3.1",
+      "factory_fit": "Идеально для товарного потока и тестов офферов",
       "turnaround": "1 день",
       "price_client": null,
-      "price_cost": "~$1-3 за ролик",
-      "video": "videos/22_natalia_vessels_bars.mp4",
-      "poster": "posters/22_natalia_vessels_bars.jpg"
+      "price_cost": "~$2-3 за шот",
+      "video": "videos/03_photoreal_perfume.mp4",
+      "poster": "posters/03_photoreal_perfume.jpg"
+    },
+    {
+      "id": "02_series_sklad",
+      "title": "3D-сериал: драма на складе",
+      "format": "series3d",
+      "format_label": "3D-Сюжеты",
+      "goal": "reach",
+      "goal_label": "Охват и Удержание",
+      "markets": [
+        "stream",
+        "ru"
+      ],
+      "niche_label": "Товарка и Селлеры",
+      "lang": "RU",
+      "duration": "15s",
+      "tagline": "Бытовой конфликт с 1-й фразы втягивает зрителя в сюжет бренда.",
+      "how_it_works": [
+        "Реплика про жену и товар бьёт в любопытство с первой секунды: зритель ждёт развязку сцены.",
+        "Постоянные 3D-герои позволяют выпускать десятки серий вокруг склада и закупок без живых актёров."
+      ],
+      "tech": "Face-lock 3D + Озвучка + Титры",
+      "factory_fit": "Серийный формат под подписку 30 видео/мес",
+      "turnaround": "1-2 дня",
+      "price_client": null,
+      "price_cost": "~$2-5 за эпизод",
+      "video": "videos/02_series_sklad.mp4",
+      "poster": "posters/02_series_sklad.jpg"
+    },
+    {
+      "id": "34_pronin_ai_bot_vs_mgr",
+      "title": "Экономика продаж: бот против живого",
+      "format": "uimotion",
+      "format_label": "UI-Моушн",
+      "goal": "trust",
+      "goal_label": "Доверие и Кейсы",
+      "markets": [
+        "flagship",
+        "ru"
+      ],
+      "niche_label": "B2B и Интеграторы",
+      "lang": "RU",
+      "duration": "51s",
+      "tagline": "Честный расчёт на экране iPhone: когда ИИ-бот сливает выручку.",
+      "how_it_works": [
+        "Контринтуитивный хук «я отговариваю клиентов ставить ИИ-бота» с первых секунд вызывает доверие у собственников.",
+        "Анимация переписки и порога окупаемости от сотен заявок отсекает мелких лидов и греет крупных клиентов на 1С."
+      ],
+      "tech": "Pronin Motion MCP + Remotion + Диктор",
+      "factory_fit": "Продающие B2B-разборы для IT-решений и автоматизации",
+      "turnaround": "2-3 дня",
+      "price_client": null,
+      "price_cost": "~$4-7 за ролик",
+      "video": "videos/34_pronin_ai_bot_vs_mgr.mp4",
+      "poster": "posters/34_pronin_ai_bot_vs_mgr.jpg"
     },
     {
       "id": "25_natalia_gluten_cards",
@@ -529,6 +421,87 @@
       "poster": "posters/25_natalia_gluten_cards.jpg"
     },
     {
+      "id": "39_broll_volcano_relations",
+      "title": "Лайф-B-Roll: тезис на фактуре",
+      "format": "livebroll",
+      "format_label": "Живой B-Roll",
+      "goal": "reach",
+      "goal_label": "Охват и Удержание",
+      "markets": [
+        "stream",
+        "ru"
+      ],
+      "niche_label": "Личный бренд",
+      "lang": "RU",
+      "duration": "8s",
+      "tagline": "Живой кадр у вулкана и спорный тезис в небе запускают дискуссию.",
+      "how_it_works": [
+        "Глубокий живой план с вулканом Агунг задаёт масштаб автора, а крупный текст в небе читается за 4 секунды.",
+        "Самый быстрый формат для сетки: один проход с телефоном на фактурной локации даёт базу под 100 тезисов на месяц."
+      ],
+      "tech": "Live B-Roll + Smart Sky Layout + Тренд-звук",
+      "factory_fit": "Конвейер 30-100+ роликов в месяц с автоматической заменой хуков и текстов",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$1-2 за ролик",
+      "video": "videos/39_broll_volcano_relations.mp4",
+      "poster": "posters/39_broll_volcano_relations.jpg"
+    },
+    {
+      "id": "16_remade_isometric_marble",
+      "title": "3D-диорама: лабиринт и золото",
+      "format": "series3d",
+      "format_label": "3D-Сюжеты",
+      "goal": "reach",
+      "goal_label": "Охват и Удержание",
+      "markets": [
+        "flagship",
+        "en"
+      ],
+      "niche_label": "Агентства и Медиа",
+      "lang": "EN",
+      "duration": "30s",
+      "tagline": "Физика золотых шаров в 3D-лабиринте держит взгляд все 30 секунд.",
+      "how_it_works": [
+        "Движение золотых шаров по ступеням работает как визуальный магнит, пока диктор вскрывает усталость от шума.",
+        "Сам кадр доказывает тезис озвучки про чистую геометрию и продаёт вкус студии ReMade без прямых продаж в лоб."
+      ],
+      "tech": "Photoreal 3D Physics VEO + Диктор",
+      "factory_fit": "Фоновый или имиджевый видеоряд под высокий чек",
+      "turnaround": "2 дня",
+      "price_client": null,
+      "price_cost": "~$3-5 за ролик",
+      "video": "videos/16_remade_isometric_marble.mp4",
+      "poster": "posters/16_remade_isometric_marble.jpg"
+    },
+    {
+      "id": "24_natalia_12plates_grid",
+      "title": "Сетка-светофор: 12 тарелок еды",
+      "format": "infocards",
+      "format_label": "Инфо-сетки",
+      "goal": "reach",
+      "goal_label": "Охват и Удержание",
+      "markets": [
+        "stream",
+        "ru"
+      ],
+      "niche_label": "Эксперты и ЗОЖ",
+      "lang": "RU",
+      "duration": "8s",
+      "tagline": "12 блюд с метками «Идеально / Избегать» заставляют жать на паузу.",
+      "how_it_works": [
+        "Мозг физически не успевает прочитать 12 карточек за 7,5 секунд - зритель пересматривает ролик по 2-3 круга.",
+        "Повторные циклы просмотра и закладки толкают ролик в рекомендации Reels и Shorts без затрат на рекламу."
+      ],
+      "tech": "Grid Comparison Engine + Цветовые маркеры",
+      "factory_fit": "Серийный формат под быстрый набор охватов",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$1-3 за ролик",
+      "video": "videos/24_natalia_12plates_grid.mp4",
+      "poster": "posters/24_natalia_12plates_grid.jpg"
+    },
+    {
       "id": "11_matrix_panda_pip",
       "title": "Матрица-пародия с окном референса",
       "format": "series3d",
@@ -554,6 +527,33 @@
       "price_cost": "~$2-3 за ролик",
       "video": "videos/11_matrix_panda_pip.mp4",
       "poster": "posters/11_matrix_panda_pip.jpg"
+    },
+    {
+      "id": "22_natalia_vessels_bars",
+      "title": "Лайф-окно: плашка с подборкой",
+      "format": "livebroll",
+      "format_label": "Живой B-Roll",
+      "goal": "reach",
+      "goal_label": "Охват и Удержание",
+      "markets": [
+        "stream",
+        "ru"
+      ],
+      "niche_label": "Эксперты и ЗОЖ",
+      "lang": "RU",
+      "duration": "8s",
+      "tagline": "Живое видео тренировки в рамке и чистый список под сохранения.",
+      "how_it_works": [
+        "Движение на пилатес-реформере цепляет глаз, а статичная белая карточка снизу заставляет нажать на паузу.",
+        "Конвейерный шаблон: за час живой съёмки собирается 50 роликов путём замены текстового списка в нижней плашке."
+      ],
+      "tech": "Remotion 60fps + Live-врезка + Плашка",
+      "factory_fit": "Массовый ежедневный поток по 30 роликов в месяц",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$1-3 за ролик",
+      "video": "videos/22_natalia_vessels_bars.mp4",
+      "poster": "posters/22_natalia_vessels_bars.jpg"
     }
   ]
 }
