@@ -16,6 +16,7 @@
   --muted:#a1a1aa;
   --acc:#3392ff;
   --ok:#00d492;
+  --bad:#ee5d62;
   --radius:16px;
 }
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
@@ -27,7 +28,7 @@ html,body{
   min-height:100vh;
   overflow-x:hidden;
 }
-.wrap{max-width:1160px;width:100%;margin:0 auto;padding:20px 16px 56px;overflow-x:clip}
+.wrap{max-width:1180px;width:100%;margin:0 auto;padding:20px 16px 72px;overflow-x:clip}
 
 /* Header */
 .head{
@@ -36,10 +37,10 @@ html,body{
   justify-content:space-between;
   flex-wrap:wrap;
   gap:12px 16px;
-  padding-bottom:18px;
+  padding-bottom:16px;
   border-bottom:1px solid var(--line);
 }
-.head > div:first-child{min-width:0;flex:1 1 240px}
+.head > div:first-child{min-width:0;flex:1 1 260px}
 .eyebrow{
   font-size:11px;
   letter-spacing:.12em;
@@ -48,9 +49,9 @@ html,body{
   color:var(--acc);
   margin-bottom:6px;
 }
-h1{font-size:clamp(22px,3.2vw,32px);font-weight:800;letter-spacing:-.02em;line-height:1.12}
+h1{font-size:clamp(21px,3.2vw,31px);font-weight:800;letter-spacing:-.02em;line-height:1.12}
 .sub{font-size:14px;color:var(--muted);margin-top:6px;line-height:1.4}
-.head-right{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.head-right{display:flex;align-items:center;gap:8px;flex-wrap:wrap;flex-shrink:0}
 .count-pill{
   font-size:12px;
   font-weight:700;
@@ -61,6 +62,19 @@ h1{font-size:clamp(22px,3.2vw,32px);font-weight:800;letter-spacing:-.02em;line-h
   border-radius:999px;
   white-space:nowrap;
 }
+.mode-btn{
+  appearance:none;
+  border:1px solid var(--line-strong);
+  background:var(--surface-2);
+  color:#e4e4e7;
+  font-size:12px;
+  font-weight:700;
+  padding:7px 12px;
+  border-radius:999px;
+  cursor:pointer;
+  white-space:nowrap;
+}
+.mode-btn.on{border-color:rgba(0,212,146,.45);background:rgba(0,212,146,.14);color:var(--ok)}
 .partner-badge{
   display:none;
   font-size:11px;
@@ -78,11 +92,11 @@ body.is-partner .partner-badge{display:inline-block}
   position:sticky;
   top:0;
   z-index:20;
-  background:rgba(12,12,15,.92);
+  background:rgba(12,12,15,.94);
   backdrop-filter:blur(12px);
   -webkit-backdrop-filter:blur(12px);
-  padding:14px 0 12px;
-  margin-bottom:16px;
+  padding:12px 0 10px;
+  margin-bottom:14px;
   border-bottom:1px solid var(--line);
   min-width:0;
   max-width:100%;
@@ -92,7 +106,7 @@ body.is-partner .partner-badge{display:inline-block}
   gap:8px;
   overflow-x:auto;
   scrollbar-width:none;
-  padding-bottom:10px;
+  padding-bottom:9px;
   min-width:0;
   max-width:100%;
 }
@@ -104,7 +118,7 @@ body.is-partner .partner-badge{display:inline-block}
   color:#d4d4d8;
   font-size:13px;
   font-weight:700;
-  padding:9px 14px;
+  padding:8px 13px;
   border-radius:999px;
   cursor:pointer;
   white-space:nowrap;
@@ -133,10 +147,7 @@ body.is-partner .partner-badge{display:inline-block}
   padding-bottom:2px;
 }
 .chip-group::-webkit-scrollbar{display:none}
-.chip{
-  flex-shrink:0;
-}
-.chip-lbl{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;white-space:nowrap;margin-right:2px}
+.chip-lbl{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;white-space:nowrap;margin-right:2px;flex-shrink:0}
 .chip{
   appearance:none;
   border:1px solid var(--line);
@@ -144,18 +155,79 @@ body.is-partner .partner-badge{display:inline-block}
   color:var(--muted);
   font-size:12px;
   font-weight:600;
-  padding:5px 11px;
+  padding:5px 10px;
   border-radius:999px;
   cursor:pointer;
   white-space:nowrap;
+  flex-shrink:0;
   transition:all .15s;
 }
 .chip:hover{color:#fff;border-color:var(--line-strong)}
 .chip.active{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.32);color:#fff}
+.chip.keep-active{background:rgba(0,212,146,.18);border-color:rgba(0,212,146,.55);color:var(--ok)}
+.chip.reject-active{background:rgba(238,93,98,.18);border-color:rgba(238,93,98,.55);color:var(--bad)}
 .chip-sep{width:1px;height:18px;background:var(--line);margin:0 4px}
-@media(max-width:720px){
+@media(max-width:760px){
   .chip-sep{display:none}
-  .chip-row{gap:8px}
+}
+
+/* Moderation Toolbar */
+.mod-bar{
+  display:none;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:10px;
+  background:var(--surface);
+  border:1px solid var(--line-strong);
+  border-radius:14px;
+  padding:11px 14px;
+  margin-bottom:16px;
+}
+body.mod-on .mod-bar{display:flex}
+.mod-stats{font-size:13px;color:#d4d4d8;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.mod-stats b{color:#fff}
+.mod-stats .k{color:var(--ok)}
+.mod-stats .r{color:var(--bad)}
+.mod-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.act-btn{
+  appearance:none;
+  border:1px solid var(--line-strong);
+  background:var(--surface-2);
+  color:#fff;
+  font-size:12.5px;
+  font-weight:700;
+  padding:8px 13px;
+  border-radius:10px;
+  cursor:pointer;
+  white-space:nowrap;
+}
+.act-btn.primary{background:var(--ok);border-color:var(--ok);color:#062319}
+.act-btn.primary:disabled{opacity:.42;cursor:not-allowed}
+.act-btn.danger{color:var(--bad);border-color:rgba(238,93,98,.35)}
+.act-btn:hover:not(:disabled){filter:brightness(1.08)}
+
+/* Export fallback drawer */
+.export-box{
+  display:none;
+  margin-bottom:16px;
+  background:var(--surface);
+  border:1px solid rgba(0,212,146,.45);
+  border-radius:14px;
+  padding:12px;
+}
+.export-box.open{display:block}
+.export-box textarea{
+  width:100%;
+  min-height:110px;
+  margin-top:8px;
+  background:#09090c;
+  color:#e4e4e7;
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:10px;
+  font-size:12px;
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
 }
 
 /* Grid */
@@ -164,20 +236,24 @@ body.is-partner .partner-badge{display:inline-block}
   grid-template-columns:repeat(4,minmax(0,1fr));
   gap:14px;
 }
-@media(max-width:960px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:980px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
 
 .card{
   background:var(--surface);
-  border:1px solid var(--line);
+  border:1.5px solid var(--line);
   border-radius:var(--radius);
   overflow:hidden;
   cursor:pointer;
   display:flex;
   flex-direction:column;
-  transition:transform .16s ease,border-color .16s ease;
+  transition:transform .16s ease,border-color .16s ease,opacity .16s ease;
 }
 .card:hover{transform:translateY(-2px);border-color:rgba(51,146,255,.55)}
+.card.status-keep{border-color:rgba(0,212,146,.72)}
+.card.status-reject{border-color:rgba(238,93,98,.45);opacity:.48}
+.card.status-reject:hover{opacity:.85}
+
 .thumb{
   position:relative;
   width:100%;
@@ -197,12 +273,11 @@ body.is-partner .partner-badge{display:inline-block}
   content:"";
   position:absolute;
   inset:0;
-  background:linear-gradient(180deg,rgba(0,0,0,.42) 0%,rgba(0,0,0,0) 28%,rgba(0,0,0,0) 68%,rgba(0,0,0,.55) 100%);
+  background:linear-gradient(180deg,rgba(0,0,0,.44) 0%,rgba(0,0,0,0) 28%,rgba(0,0,0,0) 68%,rgba(0,0,0,.55) 100%);
   pointer-events:none;
 }
-.badge-fmt,.badge-dur{
+.badge-fmt,.badge-dur,.badge-status{
   position:absolute;
-  top:9px;
   z-index:2;
   font-size:10.5px;
   font-weight:700;
@@ -211,16 +286,20 @@ body.is-partner .partner-badge{display:inline-block}
   backdrop-filter:blur(8px);
   -webkit-backdrop-filter:blur(8px);
 }
-.badge-fmt{left:9px;background:rgba(12,12,15,.72);color:#fff;border:1px solid rgba(255,255,255,.18)}
-.badge-dur{right:9px;background:rgba(12,12,15,.72);color:#e4e4e7;border:1px solid rgba(255,255,255,.14)}
+.badge-fmt{top:9px;left:9px;background:rgba(12,12,15,.72);color:#fff;border:1px solid rgba(255,255,255,.18)}
+.badge-dur{top:9px;right:9px;background:rgba(12,12,15,.72);color:#e4e4e7;border:1px solid rgba(255,255,255,.14)}
+.badge-status{display:none;bottom:9px;left:9px}
+body.mod-on .card.status-keep .badge-status{display:inline-block;background:var(--ok);color:#062319}
+body.mod-on .card.status-reject .badge-status{display:inline-block;background:var(--bad);color:#fff}
+
 .play-ico{
   position:absolute;
   left:50%;
   top:50%;
   transform:translate(-50%,-50%);
   z-index:2;
-  width:44px;
-  height:44px;
+  width:42px;
+  height:42px;
   border-radius:50%;
   background:rgba(12,12,15,.68);
   border:1.5px solid rgba(255,255,255,.45);
@@ -230,12 +309,12 @@ body.is-partner .partner-badge{display:inline-block}
   transition:transform .16s ease,background .16s ease;
 }
 .card:hover .play-ico{transform:translate(-50%,-50%) scale(1.08);background:var(--acc);border-color:var(--acc)}
-.play-ico svg{width:16px;height:16px;fill:#fff;margin-left:2px}
+.play-ico svg{width:15px;height:15px;fill:#fff;margin-left:2px}
 
-.card-body{padding:11px 12px 13px;display:flex;flex-direction:column;gap:4px;flex:1}
-.card-title{font-size:14.5px;font-weight:800;line-height:1.25;color:#fff}
+.card-body{padding:10px 11px 11px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card-title{font-size:14px;font-weight:800;line-height:1.25;color:#fff}
 .card-tag{
-  font-size:12px;
+  font-size:11.8px;
   line-height:1.35;
   color:var(--muted);
   display:-webkit-box;
@@ -243,6 +322,29 @@ body.is-partner .partner-badge{display:inline-block}
   -webkit-box-orient:vertical;
   overflow:hidden;
 }
+
+/* Card moderation buttons */
+.card-mod{
+  display:none;
+  grid-template-columns:1fr 1fr;
+  gap:6px;
+  padding:0 10px 10px;
+}
+body.mod-on .card-mod{display:grid}
+.m-btn{
+  appearance:none;
+  border:1px solid var(--line-strong);
+  background:var(--surface-2);
+  color:#d4d4d8;
+  font-size:11.5px;
+  font-weight:700;
+  padding:7px 6px;
+  border-radius:9px;
+  cursor:pointer;
+  transition:all .14s;
+}
+.m-btn.keep:hover,.m-btn.keep.active{background:rgba(0,212,146,.2);border-color:var(--ok);color:var(--ok)}
+.m-btn.reject:hover,.m-btn.reject.active{background:rgba(238,93,98,.2);border-color:var(--bad);color:var(--bad)}
 
 .empty{
   grid-column:1/-1;
@@ -279,7 +381,7 @@ body.is-partner .partner-badge{display:inline-block}
 }
 .modal.open{display:flex}
 .dialog{
-  width:min(860px,100%);
+  width:min(880px,100%);
   max-height:92vh;
   background:var(--surface);
   border:1px solid var(--line-strong);
@@ -310,13 +412,13 @@ body.is-partner .partner-badge{display:inline-block}
   object-fit:contain;
 }
 @media(max-width:740px){
-  .player-col video{max-height:54vh}
+  .player-col video{max-height:52vh}
 }
 .info-col{
   padding:22px 22px 20px;
   display:flex;
   flex-direction:column;
-  gap:14px;
+  gap:13px;
   overflow-y:auto;
 }
 .close-btn{
@@ -346,8 +448,8 @@ body.is-partner .partner-badge{display:inline-block}
   color:#e4e4e7;
 }
 .pill.acc{color:var(--acc);border-color:rgba(51,146,255,.35)}
-.info-col h2{font-size:22px;font-weight:800;line-height:1.18}
-.info-tag{font-size:14px;color:#d4d4d8;line-height:1.45}
+.info-col h2{font-size:21px;font-weight:800;line-height:1.18}
+.info-tag{font-size:13.5px;color:#d4d4d8;line-height:1.45}
 .box{
   background:var(--surface-2);
   border:1px solid var(--line);
@@ -372,9 +474,17 @@ body.is-partner .partner-badge{display:inline-block}
 .price-box.visible{display:block}
 .price-val{font-size:15px;font-weight:800;color:var(--ok)}
 
+.modal-mod{
+  display:none;
+  grid-template-columns:1fr 1fr;
+  gap:8px;
+}
+body.mod-on .modal-mod{display:grid}
+.modal-mod .m-btn{padding:10px 12px;font-size:13px}
+
 .modal-foot{
   margin-top:auto;
-  padding-top:6px;
+  padding-top:4px;
   display:flex;
   align-items:center;
   gap:8px;
@@ -404,28 +514,48 @@ body.is-partner .partner-badge{display:inline-block}
 .cta-btn:hover{filter:brightness(1.08)}
 </style>
 </head>
-<body>
+<body class="mod-on">
 <div class="wrap">
   <header class="head">
     <div>
-      <div class="eyebrow">Контент-завод · Витрина форматов 9:16</div>
-      <h1>Примеры роликов под любую нишу</h1>
-      <p class="sub">Фильтруй по формату, задаче и нише. Нажми на карточку, чтобы посмотреть видео со звуком.</p>
+      <div class="eyebrow">Контент-завод · Все форматы 9:16</div>
+      <h1>Каталог форматов и роликов</h1>
+      <p class="sub">Фильтруй по формату, задаче, нише или статусу отбора. Нажми на ролик для просмотра со звуком.</p>
     </div>
     <div class="head-right">
       <span class="partner-badge">Режим партнёра</span>
-      <span class="count-pill" id="countPill">10 роликов</span>
+      <button class="mode-btn on" id="modToggle">Модерация: ВКЛ</button>
+      <span class="count-pill" id="countPill">24 ролика</span>
     </div>
   </header>
 
   <section class="filters" aria-label="Фильтры">
     <div class="tabs" id="formatTabs"></div>
     <div class="chip-row">
-      <div class="chip-group" id="goalChips"><span class="chip-lbl">Задача:</span></div>
+      <div class="chip-group" id="statusChips"></div>
+      <div class="chip-sep" id="statusSep"></div>
+      <div class="chip-group" id="goalChips"></div>
       <div class="chip-sep"></div>
-      <div class="chip-group" id="nicheChips"><span class="chip-lbl">Ниша:</span></div>
+      <div class="chip-group" id="nicheChips"></div>
     </div>
   </section>
+
+  <section class="mod-bar" id="modBar" aria-label="Панель модерации">
+    <div class="mod-stats" id="modStats"></div>
+    <div class="mod-actions">
+      <button class="act-btn primary" id="copyBtn">Скопировать одобренные (0)</button>
+      <button class="act-btn" id="exportJsonBtn">Скачать JSON</button>
+      <button class="act-btn danger" id="resetModBtn">Сбросить</button>
+    </div>
+  </section>
+
+  <div class="export-box" id="exportBox">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+      <strong style="font-size:13px;color:var(--ok)">Список одобренных роликов (выдели и скопируй):</strong>
+      <button class="act-btn" id="closeExportBtn" style="padding:4px 10px">Закрыть</button>
+    </div>
+    <textarea id="exportArea" readonly></textarea>
+  </div>
 
   <main class="grid" id="grid"></main>
 </div>
@@ -445,6 +575,10 @@ body.is-partner .partner-badge{display:inline-block}
       </div>
       <h2 id="mTitle"></h2>
       <p class="info-tag" id="mTag"></p>
+      <div class="modal-mod">
+        <button class="m-btn keep" id="mKeepBtn">&#10003; Оставить</button>
+        <button class="m-btn reject" id="mRejectBtn">&#10005; Отклонить</button>
+      </div>
       <div class="box">
         <div class="box-title">Как работает ролик</div>
         <ul id="mNotes"></ul>
@@ -479,17 +613,19 @@ body.is-partner .partner-badge{display:inline-block}
 </div>
 
 <script>
+const STORAGE_KEY = "factory_portfolio_moderation_v1";
 const CATALOG_FALLBACK = {
-  "version": "1.0",
+  "version": "2.0",
   "show_prices": false,
   "cta_username": "preevolution_new",
   "formats": [
     { "id": "all", "label": "Все форматы" },
     { "id": "series", "label": "AI-Сериалы и Скетчи" },
-    { "id": "photoreal", "label": "Фотореал и Лайфстайл" },
+    { "id": "photoreal", "label": "Фотореал и Локации" },
     { "id": "ui", "label": "Продуктовый UI" },
-    { "id": "avatar", "label": "Аватар и Липсинк" },
-    { "id": "motion", "label": "Моушн и Разборы" }
+    { "id": "avatar", "label": "Аватар и Эксперт" },
+    { "id": "vox", "label": "VOX-коллаж" },
+    { "id": "motion", "label": "Моушн и Инфографика" }
   ],
   "goals": [
     { "id": "all", "label": "Любая задача" },
@@ -521,10 +657,10 @@ const CATALOG_FALLBACK = {
         "Отлично заходит под пересылки друзьям и массовые охваты в Reels/Shorts."
       ],
       "tech": "Veo 3.1 + Звуковой дизайн",
-      "factory_fit": "Можно ставить на поток и прогонять через uniq.sh",
+      "factory_fit": "Ставится на поток и размножается через uniq.sh",
       "turnaround": "1-2 дня",
       "price_client": null,
-      "price_cost": "~$2-4 за генерацию",
+      "price_cost": "~$2-4 за ролик",
       "video": "videos/01_gta_sketch.mp4",
       "poster": "posters/01_gta_sketch.jpg"
     },
@@ -552,8 +688,123 @@ const CATALOG_FALLBACK = {
       "poster": "posters/02_series_sklad.jpg"
     },
     {
+      "id": "11_matrix_panda_pip",
+      "title": "Кино-пародия с PiP (Матрица)",
+      "format": "series",
+      "format_label": "AI-Сериал",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": ["experts", "it"],
+      "niche_label": "Эксперты и IT",
+      "duration": "12s",
+      "tagline": "Отсылка к культовой сцене плюс врезка референса в углу.",
+      "how_it_works": [
+        "Формат «картинка в картинке» удерживает внимание зрителей за счёт сравнения.",
+        "Хорошо работает как быстрый вирусный заход без долгого объяснения."
+      ],
+      "tech": "Veo 3.1 + PiP-композитинг",
+      "factory_fit": "Шаблон кино-пародий под любую тему бизнеса",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$2-3 за ролик",
+      "video": "videos/11_matrix_panda_pip.mp4",
+      "poster": "posters/11_matrix_panda_pip.jpg"
+    },
+    {
+      "id": "12_ep01_big_boss",
+      "title": "Полная 3D-серия: «Большой Босс»",
+      "format": "series",
+      "format_label": "AI-Сериал",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": ["beauty", "it", "experts"],
+      "niche_label": "Товарка и IT",
+      "duration": "90s",
+      "tagline": "Полноценная мини-серия с сюжетом, несколькими сценами и музыкой.",
+      "how_it_works": [
+        "Многосценовая драматургия с постоянным маскотом и закрученным сюжетом.",
+        "Формат длинного удержания: аудитория смотрит до развязки и ждёт следующую серию."
+      ],
+      "tech": "Мультишот Veo 3.1 + Саунд-дизайн + Голос",
+      "factory_fit": "Флагманский бренд-сериал на 10+ эпизодов",
+      "turnaround": "3-5 дней",
+      "price_client": null,
+      "price_cost": "~$10-18 за серию",
+      "video": "videos/12_ep01_big_boss.mp4",
+      "poster": "posters/12_ep01_big_boss.jpg"
+    },
+    {
+      "id": "13_ep02_sklad_master",
+      "title": "3D-серия №2: «Гуанчжоу слезам не верит»",
+      "format": "series",
+      "format_label": "AI-Сериал",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": ["beauty", "auto"],
+      "niche_label": "Товарка и Логистика",
+      "duration": "87s",
+      "tagline": "Сериал про карго и бизнес с титрами и кинематографичным звуком.",
+      "how_it_works": [
+        "Реальные боли предпринимателей в лёгкой комедийной 3D-упаковке.",
+        "Готовый образец того, как нативно продавать B2B-услуги через историю."
+      ],
+      "tech": "3D-сериал + Netflix-звук + Титры",
+      "factory_fit": "Бренд-сериал под нишу бизнеса и логистики",
+      "turnaround": "3-5 дней",
+      "price_client": null,
+      "price_cost": "~$10-18 за серию",
+      "video": "videos/13_ep02_sklad_master.mp4",
+      "poster": "posters/13_ep02_sklad_master.jpg"
+    },
+    {
+      "id": "14_ep03_parkovka",
+      "title": "3D-серия №3: «Парковка» (сплит-экран)",
+      "format": "series",
+      "format_label": "AI-Сериал",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": ["auto", "beauty", "experts"],
+      "niche_label": "Универсальный формат",
+      "duration": "62s",
+      "tagline": "Динамичный диалог двух героев на разделённом экране с субтитрами.",
+      "how_it_works": [
+        "Сплит-экран сразу создаёт конфликт и диалог без лишних вступлений.",
+        "Крупные субтитры в нижней зоне читаются даже без звука в ленте."
+      ],
+      "tech": "Сплит-монтаж + Face-lock + Кинетик-титры",
+      "factory_fit": "Масштабируется на десятки бытовых и бизнес-конфликтов",
+      "turnaround": "3-4 дня",
+      "price_client": null,
+      "price_cost": "~$8-15 за серию",
+      "video": "videos/14_ep03_parkovka.mp4",
+      "poster": "posters/14_ep03_parkovka.jpg"
+    },
+    {
+      "id": "15_dopamine_series",
+      "title": "Мини-сериал «Дофамин» (1/4)",
+      "format": "series",
+      "format_label": "AI-Сериал",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": ["experts"],
+      "niche_label": "Эксперты и Здоровье",
+      "duration": "28s",
+      "tagline": "Обучающий микро-сериал: верхняя плашка номера серии плюс сюжет.",
+      "how_it_works": [
+        "Плашка «Серия 1/4» в шапке мотивирует досмотреть и перейти в профиль за 2-й серией.",
+        "Переводит сложную тему эксперта в простой визуальный сценарий на 30 секунд."
+      ],
+      "tech": "Series Engine + Плашка серии + Озвучка",
+      "factory_fit": "Пакет сериалов для онлайн-школ и экспертов",
+      "turnaround": "1-2 дня",
+      "price_client": null,
+      "price_cost": "~$3-6 за эпизод",
+      "video": "videos/15_dopamine_series.mp4",
+      "poster": "posters/15_dopamine_series.jpg"
+    },
+    {
       "id": "03_photoreal_perfume",
-      "title": "Глянец без съёмок",
+      "title": "Глянец без съёмок (парфюм)",
       "format": "photoreal",
       "format_label": "Фотореал",
       "goal": "offer",
@@ -576,7 +827,7 @@ const CATALOG_FALLBACK = {
     },
     {
       "id": "04_photoreal_boutique",
-      "title": "Бутик и атмосфера",
+      "title": "Бутик и атмосфера бренда",
       "format": "photoreal",
       "format_label": "Фотореал",
       "goal": "trust",
@@ -596,6 +847,29 @@ const CATALOG_FALLBACK = {
       "price_cost": "~$2-4 за ролик",
       "video": "videos/04_photoreal_boutique.mp4",
       "poster": "posters/04_photoreal_boutique.jpg"
+    },
+    {
+      "id": "16_drone_canton",
+      "title": "Киношный дрон-пролёт (ночь)",
+      "format": "photoreal",
+      "format_label": "Фотореал",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": ["auto", "beauty", "it"],
+      "niche_label": "Тревел и Бизнес",
+      "duration": "12s",
+      "tagline": "Масштабная ночная сцена с дроном и героями в мегаполисе.",
+      "how_it_works": [
+        "Визуальный масштаб дорогой продакшн-съёмки в мегаполисе за копейки.",
+        "Работает как цепляющий B-roll или заход для тревел/логистики/недвижимости."
+      ],
+      "tech": "Veo 3.1 Cinema + Ночной свет",
+      "factory_fit": "Любая локация мира под задачу клиента",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$2-4 за ролик",
+      "video": "videos/16_drone_canton.mp4",
+      "poster": "posters/16_drone_canton.jpg"
     },
     {
       "id": "05_ui_service_offer",
@@ -622,7 +896,7 @@ const CATALOG_FALLBACK = {
     },
     {
       "id": "06_ui_app_flow",
-      "title": "Схема работы продукта",
+      "title": "Схема работы приложения",
       "format": "ui",
       "format_label": "Продуктовый UI",
       "goal": "trust",
@@ -644,10 +918,33 @@ const CATALOG_FALLBACK = {
       "poster": "posters/06_ui_app_flow.jpg"
     },
     {
+      "id": "17_pintopay_tourism",
+      "title": "Персонаж-стикер + сторителл",
+      "format": "ui",
+      "format_label": "Продуктовый UI",
+      "goal": "offer",
+      "goal_label": "Прямой оффер",
+      "niches": ["it", "beauty"],
+      "niche_label": "Сервисы и Тревел",
+      "duration": "35s",
+      "tagline": "Иллюстрация-персонаж, иконки и плавный визуальный сценарий.",
+      "how_it_works": [
+        "Мягкая журнальная подача с лёгкой анимацией иконок и чистым фоном.",
+        "Объясняет выгоду сервиса или оффера простыми визуальными метафорами."
+      ],
+      "tech": "Remotion-сборка + Стикер-графика + Звук",
+      "factory_fit": "Подходит для финтеха, тревел и мобильных аппов",
+      "turnaround": "2 дня",
+      "price_client": null,
+      "price_cost": "~$3-6 за ролик",
+      "video": "videos/17_pintopay_tourism.mp4",
+      "poster": "posters/17_pintopay_tourism.jpg"
+    },
+    {
       "id": "07_avatar_lipsync_en",
       "title": "Липсинк на английском (США)",
       "format": "avatar",
-      "format_label": "Аватар / Липсинк",
+      "format_label": "Аватар и Эксперт",
       "goal": "trust",
       "goal_label": "Доверие / Кейс",
       "niches": ["beauty", "experts", "it"],
@@ -668,9 +965,9 @@ const CATALOG_FALLBACK = {
     },
     {
       "id": "08_avatar_podcast",
-      "title": "AI-подкаст с экспертом",
+      "title": "AI-подкаст с экспертом (муж.)",
       "format": "avatar",
-      "format_label": "Аватар / Липсинк",
+      "format_label": "Аватар и Эксперт",
       "goal": "trust",
       "goal_label": "Доверие / Кейс",
       "niches": ["experts", "auto"],
@@ -690,10 +987,125 @@ const CATALOG_FALLBACK = {
       "poster": "posters/08_avatar_podcast.jpg"
     },
     {
+      "id": "18_expert_docu",
+      "title": "Эксперт-подкаст + титры (жен.)",
+      "format": "avatar",
+      "format_label": "Аватар и Эксперт",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": ["experts", "beauty"],
+      "niche_label": "Эксперты и Консалтинг",
+      "duration": "38s",
+      "tagline": "Длинный экспертный монолог в студии с динамичными субтитрами.",
+      "how_it_works": [
+        "Имитирует полноценную подкаст-студию с тёплым светом и живой мимикой.",
+        "Формат для глубокого раскрытия болей и прогрева в директ."
+      ],
+      "tech": "Студийный аватар + Кинетик-субтитры",
+      "factory_fit": "Регулярная экспертная сетка без съёмочных смен",
+      "turnaround": "2 дня",
+      "price_client": null,
+      "price_cost": "~$3-6 за ролик",
+      "video": "videos/18_expert_docu.mp4",
+      "poster": "posters/18_expert_docu.jpg"
+    },
+    {
+      "id": "19_talk_stage_clip",
+      "title": "Нарезка со сцены + B-roll",
+      "format": "avatar",
+      "format_label": "Аватар и Эксперт",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": ["experts", "it"],
+      "niche_label": "Эксперты и Спикеры",
+      "duration": "55s",
+      "tagline": "Живое выступление со звуком, субтитрами и динамичными вставками.",
+      "how_it_works": [
+        "Берётся 1 живой исходник с конференции или вебинара и режется на 10+ плотных рилс.",
+        "Авто-субтитры, зум-акценты и перебивки держат внимание до финала."
+      ],
+      "tech": "Авто-нарезка + Зум + Титры",
+      "factory_fit": "Конвейер рилс из одного выступления или созвона",
+      "turnaround": "1-2 дня",
+      "price_client": null,
+      "price_cost": "~$1-2 за нарезку",
+      "video": "videos/19_talk_stage_clip.mp4",
+      "poster": "posters/19_talk_stage_clip.jpg"
+    },
+    {
+      "id": "20_rudenko_expert",
+      "title": "Упаковка эксперта (B-roll + текст)",
+      "format": "avatar",
+      "format_label": "Аватар и Эксперт",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": ["experts", "beauty"],
+      "niche_label": "Эксперты и Нутрициология",
+      "duration": "8s",
+      "tagline": "Быстрый виральный рилс: сочная картинка плюс острый текст на экране.",
+      "how_it_works": [
+        "Короткий текстовый хук провоцирует репосты и сохранения в первые секунды.",
+        "Отлично перерабатывает базу знаний эксперта в ежедневный трафик."
+      ],
+      "tech": "Массовый генератор Reels + Текст-хуки",
+      "factory_fit": "Можно выпускать пачками по 30-100 роликов в месяц",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$1-2 за ролик",
+      "video": "videos/20_rudenko_expert.mp4",
+      "poster": "posters/20_rudenko_expert.jpg"
+    },
+    {
+      "id": "21_vox_netflix",
+      "title": "VOX-документалка: «Netflix vs Blockbuster»",
+      "format": "vox",
+      "format_label": "VOX-коллаж",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": ["it", "experts"],
+      "niche_label": "Бизнес и Маркетинг",
+      "duration": "30s",
+      "tagline": "Журнальный фотоколлаж в рамке с вырезками, титрами и историей бренда.",
+      "how_it_works": [
+        "Высокий статус и эстетика западного медиа-продакшна в стиле YouTube VOX.",
+        "Сложные бизнес-сюжеты смотрятся на одном дыхании и собирают закладки."
+      ],
+      "tech": "Vox Collage Engine + Фотореал + Звук",
+      "factory_fit": "Автоматическая сборка историй брендов и разборов",
+      "turnaround": "2-3 дня",
+      "price_client": null,
+      "price_cost": "~$4-7 за ролик",
+      "video": "videos/21_vox_netflix.mp4",
+      "poster": "posters/21_vox_netflix.jpg"
+    },
+    {
+      "id": "22_vox_customs",
+      "title": "VOX-коллаж под бизнес-кейс",
+      "format": "vox",
+      "format_label": "VOX-коллаж",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": ["auto", "it", "experts"],
+      "niche_label": "Логистика и B2B",
+      "duration": "13s",
+      "tagline": "Документальная драматизация острой боли («20 млн зависли на таможне»).",
+      "how_it_works": [
+        "Маркерная подсветка ключевых цифр и стилизованная вырезка контейнера.",
+        "С первого кадра цепляет целевого предпринимателя из нужной отрасли."
+      ],
+      "tech": "VCME Коллаж + Анимация вырезок + SFX",
+      "factory_fit": "Упаковка жёстких B2B-кейсов без съёмки",
+      "turnaround": "1-2 дня",
+      "price_client": null,
+      "price_cost": "~$3-5 за ролик",
+      "video": "videos/22_vox_customs.mp4",
+      "poster": "posters/22_vox_customs.jpg"
+    },
+    {
       "id": "09_motion_case_3m",
       "title": "Кейс в цифрах: 3М vs 50к",
       "format": "motion",
-      "format_label": "Моушн и Кейсы",
+      "format_label": "Моушн и Графика",
       "goal": "trust",
       "goal_label": "Доверие / Кейс",
       "niches": ["auto", "experts"],
@@ -716,7 +1128,7 @@ const CATALOG_FALLBACK = {
       "id": "10_hybrid_farm_reel",
       "title": "Ферма в деле: живые кадры",
       "format": "motion",
-      "format_label": "Моушн и Кейсы",
+      "format_label": "Моушн и Графика",
       "goal": "offer",
       "goal_label": "Прямой оффер",
       "niches": ["it", "experts"],
@@ -734,6 +1146,52 @@ const CATALOG_FALLBACK = {
       "price_cost": "~$3-5 за ролик",
       "video": "videos/10_hybrid_farm_reel.mp4",
       "poster": "posters/10_hybrid_farm_reel.jpg"
+    },
+    {
+      "id": "23_pronin_template_c",
+      "title": "Код-моушн + саунд-дизайн",
+      "format": "motion",
+      "format_label": "Моушн и Графика",
+      "goal": "offer",
+      "goal_label": "Прямой оффер",
+      "niches": ["it", "experts"],
+      "niche_label": "Агентства и IT",
+      "duration": "23s",
+      "tagline": "Чёткая UI-анимация на коде (шестерёнки, карточки, голос и SFX).",
+      "how_it_works": [
+        "Программируемый шаблон: достаточно сменить текст и цифры в конфиге.",
+        "Премиальная визуальная чистота, как у топовых диджитал-студий."
+      ],
+      "tech": "Remotion-код + Персонаж + Саунд-дизайн",
+      "factory_fit": "Массовая генерация по шаблонам кода за минуты",
+      "turnaround": "1-2 дня",
+      "price_client": null,
+      "price_cost": "~$2-4 за ролик",
+      "video": "videos/23_pronin_template_c.mp4",
+      "poster": "posters/23_pronin_template_c.jpg"
+    },
+    {
+      "id": "24_trinity_motion",
+      "title": "Кинетическая типографика (+500к)",
+      "format": "motion",
+      "format_label": "Моушн и Графика",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": ["experts", "it"],
+      "niche_label": "Эксперты и Инфобизнес",
+      "duration": "43s",
+      "tagline": "Плавный 3D-холст с переключателями, цифрами и персонажем.",
+      "how_it_works": [
+        "Непрерывная камера удерживает взгляд: слова, переключатели и суммы оживают в такт речи.",
+        "Сделано на движке кода, без ручной сборки каждого кадра в After Effects."
+      ],
+      "tech": "Continuous Canvas Remotion + Озвучка",
+      "factory_fit": "Премиальные экспертные рилс на автопилоте",
+      "turnaround": "2 дня",
+      "price_client": null,
+      "price_cost": "~$3-5 за ролик",
+      "video": "videos/24_trinity_motion.mp4",
+      "poster": "posters/24_trinity_motion.jpg"
     }
   ]
 };
@@ -742,13 +1200,35 @@ const params = new URLSearchParams(location.search);
 const viewMode = params.get("view") === "partner" ? "partner" : "client";
 if (viewMode === "partner") document.body.classList.add("is-partner");
 
+let modEnabled = params.get("mode") !== "client";
+function syncModModeUI() {
+  document.body.classList.toggle("mod-on", modEnabled);
+  const btn = document.getElementById("modToggle");
+  btn.textContent = modEnabled ? "Модерация: ВКЛ" : "Модерация: ВЫКЛ";
+  btn.classList.toggle("on", modEnabled);
+  document.getElementById("statusChips").style.display = modEnabled ? "flex" : "none";
+  document.getElementById("statusSep").style.display = modEnabled ? "block" : "none";
+}
+
+function loadVotes() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    return raw ? JSON.parse(raw) : {};
+  } catch (e) { return {}; }
+}
+function saveVotes(v) {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(v)); } catch (e) {}
+}
+
 const tg = window.Telegram && window.Telegram.WebApp ? window.Telegram.WebApp : null;
 if (tg) {
   try { tg.ready(); tg.expand(); } catch (e) {}
 }
 
 let catalog = CATALOG_FALLBACK;
-const state = { format: "all", goal: "all", niche: "all", filtered: [], currentIndex: -1 };
+let votes = loadVotes();
+let resetArmed = false;
+const state = { format: "all", status: "all", goal: "all", niche: "all", filtered: [], currentIndex: -1 };
 
 function decl(n) {
   const m10 = n % 10, m100 = n % 100;
@@ -757,15 +1237,71 @@ function decl(n) {
   return `${n} роликов`;
 }
 
+function getCounts() {
+  let keep = 0, reject = 0, unmarked = 0;
+  for (const it of catalog.items) {
+    const v = votes[it.id];
+    if (v === "keep") keep++;
+    else if (v === "reject") reject++;
+    else unmarked++;
+  }
+  return { total: catalog.items.length, keep, reject, unmarked };
+}
+
+function setVote(id, val) {
+  if (votes[id] === val) delete votes[id];
+  else votes[id] = val;
+  saveVotes(votes);
+  resetArmed = false;
+  renderAll();
+  if (state.currentIndex >= 0 && state.filtered[state.currentIndex]) {
+    updateModalModButtons(state.filtered[state.currentIndex].id);
+  }
+}
+
+function renderModStats() {
+  const c = getCounts();
+  document.getElementById("modStats").innerHTML =
+    `<span>Всего: <b>${c.total}</b></span>` +
+    `<span class="k">Оставить: <b>${c.keep}</b></span>` +
+    `<span class="r">Отклонить: <b>${c.reject}</b></span>` +
+    `<span>Без оценки: <b>${c.unmarked}</b></span>`;
+  const copyBtn = document.getElementById("copyBtn");
+  copyBtn.textContent = `Скопировать одобренные (${c.keep})`;
+  copyBtn.disabled = c.keep === 0;
+  const expBtn = document.getElementById("exportJsonBtn");
+  expBtn.textContent = `Скачать JSON (${c.keep})`;
+  expBtn.disabled = c.keep === 0;
+  const rBtn = document.getElementById("resetModBtn");
+  rBtn.textContent = resetArmed ? "Подтвердить сброс?" : "Сбросить";
+}
+
 function renderFilters() {
   const tabsEl = document.getElementById("formatTabs");
-  tabsEl.innerHTML = catalog.formats.map(f =>
-    `<button class="tab ${state.format === f.id ? "active" : ""}" data-fmt="${f.id}">${f.label}</button>`
-  ).join("");
+  tabsEl.innerHTML = catalog.formats.map(f => {
+    const cnt = f.id === "all" ? catalog.items.length : catalog.items.filter(i => i.format === f.id).length;
+    return `<button class="tab ${state.format === f.id ? "active" : ""}" data-fmt="${f.id}">${f.label} (${cnt})</button>`;
+  }).join("");
   tabsEl.querySelectorAll("button").forEach(btn => btn.onclick = () => {
     state.format = btn.dataset.fmt;
-    renderFilters();
-    renderGrid();
+    renderAll();
+  });
+
+  const c = getCounts();
+  const statusDefs = [
+    { id: "all", label: `Все (${c.total})`, cls: "" },
+    { id: "unmarked", label: `Без оценки (${c.unmarked})`, cls: "" },
+    { id: "keep", label: `Оставить (${c.keep})`, cls: "keep-active" },
+    { id: "reject", label: `Отклонить (${c.reject})`, cls: "reject-active" }
+  ];
+  const stEl = document.getElementById("statusChips");
+  stEl.innerHTML = `<span class="chip-lbl">Отбор:</span>` + statusDefs.map(s => {
+    const activeCls = state.status === s.id ? (s.cls || "active") : "";
+    return `<button class="chip ${activeCls}" data-st="${s.id}">${s.label}</button>`;
+  }).join("");
+  stEl.querySelectorAll("button").forEach(btn => btn.onclick = () => {
+    state.status = btn.dataset.st;
+    renderAll();
   });
 
   const goalEl = document.getElementById("goalChips");
@@ -774,8 +1310,7 @@ function renderFilters() {
   ).join("");
   goalEl.querySelectorAll("button").forEach(btn => btn.onclick = () => {
     state.goal = btn.dataset.goal;
-    renderFilters();
-    renderGrid();
+    renderAll();
   });
 
   const nicheEl = document.getElementById("nicheChips");
@@ -784,8 +1319,7 @@ function renderFilters() {
   ).join("");
   nicheEl.querySelectorAll("button").forEach(btn => btn.onclick = () => {
     state.niche = btn.dataset.niche;
-    renderFilters();
-    renderGrid();
+    renderAll();
   });
 }
 
@@ -794,6 +1328,10 @@ function renderGrid() {
     if (state.format !== "all" && item.format !== state.format) return false;
     if (state.goal !== "all" && item.goal !== state.goal) return false;
     if (state.niche !== "all" && !item.niches.includes(state.niche)) return false;
+    if (modEnabled && state.status !== "all") {
+      const v = votes[item.id] || "unmarked";
+      if (state.status !== v) return false;
+    }
     return true;
   });
 
@@ -803,32 +1341,42 @@ function renderGrid() {
   if (!state.filtered.length) {
     grid.innerHTML = `
       <div class="empty">
-        <p>Под эту комбинацию фильтров пока нет примеров.</p>
-        <button class="reset-btn" id="resetBtn">Сбросить фильтры</button>
+        <p>Под эту комбинацию фильтров роликов нет.</p>
+        <button class="reset-btn" id="resetFiltersBtn">Сбросить фильтры</button>
       </div>`;
-    document.getElementById("resetBtn").onclick = () => {
-      state.format = "all"; state.goal = "all"; state.niche = "all";
-      renderFilters(); renderGrid();
+    document.getElementById("resetFiltersBtn").onclick = () => {
+      state.format = "all"; state.status = "all"; state.goal = "all"; state.niche = "all";
+      renderAll();
     };
     return;
   }
 
-  grid.innerHTML = state.filtered.map((item, idx) => `
-    <article class="card" data-idx="${idx}" tabindex="0">
-      <div class="thumb">
-        <img src="${item.poster}" alt="${item.title}" loading="lazy">
-        <span class="badge-fmt">${item.format_label}</span>
-        <span class="badge-dur">${item.duration}</span>
-        <div class="play-ico" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+  grid.innerHTML = state.filtered.map((item, idx) => {
+    const v = votes[item.id];
+    const stClass = v === "keep" ? "status-keep" : v === "reject" ? "status-reject" : "";
+    const stText = v === "keep" ? "✓ Оставить" : v === "reject" ? "✕ Отклонить" : "";
+    return `
+      <article class="card ${stClass}" data-idx="${idx}" tabindex="0">
+        <div class="thumb">
+          <img src="${item.poster}" alt="${item.title}" loading="lazy">
+          <span class="badge-fmt">${item.format_label}</span>
+          <span class="badge-dur">${item.duration}</span>
+          <span class="badge-status">${stText}</span>
+          <div class="play-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          </div>
         </div>
-      </div>
-      <div class="card-body">
-        <div class="card-title">${item.title}</div>
-        <div class="card-tag">${item.tagline}</div>
-      </div>
-    </article>
-  `).join("");
+        <div class="card-body">
+          <div class="card-title">${item.title}</div>
+          <div class="card-tag">${item.tagline}</div>
+        </div>
+        <div class="card-mod">
+          <button class="m-btn keep ${v === "keep" ? "active" : ""}" data-id="${item.id}" data-act="keep">&#10003; Оставить</button>
+          <button class="m-btn reject ${v === "reject" ? "active" : ""}" data-id="${item.id}" data-act="reject">&#10005; Отклонить</button>
+        </div>
+      </article>
+    `;
+  }).join("");
 
   grid.querySelectorAll(".card").forEach(card => {
     const idx = Number(card.dataset.idx);
@@ -837,6 +1385,29 @@ function renderGrid() {
       if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openModal(idx); }
     };
   });
+  grid.querySelectorAll(".m-btn").forEach(btn => {
+    btn.onclick = (e) => {
+      e.stopPropagation();
+      setVote(btn.dataset.id, btn.dataset.act);
+    };
+  });
+}
+
+function renderAll() {
+  syncModModeUI();
+  renderFilters();
+  renderModStats();
+  renderGrid();
+}
+
+function updateModalModButtons(id) {
+  const v = votes[id];
+  const kb = document.getElementById("mKeepBtn");
+  const rb = document.getElementById("mRejectBtn");
+  kb.classList.toggle("active", v === "keep");
+  rb.classList.toggle("active", v === "reject");
+  kb.onclick = () => setVote(id, "keep");
+  rb.onclick = () => setVote(id, "reject");
 }
 
 function openModal(idx) {
@@ -854,6 +1425,7 @@ function openModal(idx) {
   document.getElementById("mTech").textContent = item.tech;
   document.getElementById("mTurnaround").textContent = item.turnaround;
   document.getElementById("mFit").textContent = item.factory_fit;
+  updateModalModButtons(item.id);
 
   const priceBox = document.getElementById("mPriceBox");
   const showPrices = Boolean(catalog.show_prices) || params.get("prices") === "1";
@@ -909,6 +1481,67 @@ function closeModal() {
   }
 }
 
+document.getElementById("modToggle").onclick = () => {
+  modEnabled = !modEnabled;
+  if (!modEnabled && state.status !== "all") state.status = "all";
+  renderAll();
+};
+
+document.getElementById("copyBtn").onclick = async () => {
+  const approved = catalog.items.filter(it => votes[it.id] === "keep");
+  const rejected = catalog.items.filter(it => votes[it.id] === "reject");
+  if (!approved.length) return;
+  const lines = [
+    `Одобренные ролики для портфолио (${approved.length} из ${catalog.items.length}):`,
+    ...approved.map((it, i) => `${i + 1}. [${it.format_label}] ${it.title} (${it.id}, ${it.duration})`),
+  ];
+  if (rejected.length) {
+    lines.push("", `Отклонено (${rejected.length}): ${rejected.map(it => it.id).join(", ")}`);
+  }
+  const text = lines.join("\n");
+  const box = document.getElementById("exportBox");
+  const area = document.getElementById("exportArea");
+  area.value = text;
+  try {
+    await navigator.clipboard.writeText(text);
+    const b = document.getElementById("copyBtn");
+    const orig = b.textContent;
+    b.textContent = "Скопировано ✓";
+    setTimeout(() => { b.textContent = orig; }, 1800);
+  } catch (e) {
+    box.classList.add("open");
+    area.select();
+  }
+};
+
+document.getElementById("closeExportBtn").onclick = () => document.getElementById("exportBox").classList.remove("open");
+
+document.getElementById("exportJsonBtn").onclick = () => {
+  const approved = catalog.items.filter(it => votes[it.id] === "keep");
+  if (!approved.length) return;
+  const out = { ...catalog, items: approved };
+  const blob = new Blob([JSON.stringify(out, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "approved_catalog.json";
+  a.click();
+  URL.revokeObjectURL(a.href);
+};
+
+document.getElementById("resetModBtn").onclick = () => {
+  if (!resetArmed) {
+    resetArmed = true;
+    renderModStats();
+    setTimeout(() => { if (resetArmed) { resetArmed = false; renderModStats(); } }, 3500);
+    return;
+  }
+  votes = {};
+  saveVotes(votes);
+  resetArmed = false;
+  if (state.status !== "all") state.status = "all";
+  renderAll();
+};
+
 document.getElementById("closeBtn").onclick = closeModal;
 document.getElementById("modal").onclick = (e) => { if (e.target.id === "modal") closeModal(); };
 document.getElementById("prevBtn").onclick = () => openModal(state.currentIndex - 1);
@@ -918,6 +1551,11 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") closeModal();
   if (e.key === "ArrowLeft" && state.currentIndex > 0) openModal(state.currentIndex - 1);
   if (e.key === "ArrowRight" && state.currentIndex < state.filtered.length - 1) openModal(state.currentIndex + 1);
+  if (modEnabled && state.filtered[state.currentIndex]) {
+    const id = state.filtered[state.currentIndex].id;
+    if (e.key === "1") setVote(id, "keep");
+    if (e.key === "2") setVote(id, "reject");
+  }
 });
 
 (async function init() {
@@ -925,8 +1563,7 @@ document.addEventListener("keydown", (e) => {
     const res = await fetch("./catalog.json", { cache: "no-store" });
     if (res.ok) catalog = await res.json();
   } catch (e) {}
-  renderFilters();
-  renderGrid();
+  renderAll();
 })();
 </script>
 </body>
