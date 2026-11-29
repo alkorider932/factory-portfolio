@@ -1,0 +1,258 @@
+{
+  "version": "1.0",
+  "show_prices": false,
+  "cta_username": "preevolution_new",
+  "formats": [
+    { "id": "all", "label": "Все форматы" },
+    { "id": "series", "label": "AI-Сериалы и Скетчи" },
+    { "id": "photoreal", "label": "Фотореал и Лайфстайл" },
+    { "id": "ui", "label": "Продуктовый UI" },
+    { "id": "avatar", "label": "Аватар и Липсинк" },
+    { "id": "motion", "label": "Моушн и Разборы" }
+  ],
+  "goals": [
+    { "id": "all", "label": "Любая задача" },
+    { "id": "viral", "label": "Вирал / Охваты" },
+    { "id": "trust", "label": "Доверие / Кейс" },
+    { "id": "offer", "label": "Прямой оффер" }
+  ],
+  "niches": [
+    { "id": "all", "label": "Все ниши" },
+    { "id": "it", "label": "IT и Сервисы" },
+    { "id": "beauty", "label": "Бьюти и Товарка" },
+    { "id": "auto", "label": "Авто и Услуги" },
+    { "id": "experts", "label": "Эксперты" }
+  ],
+  "items": [
+    {
+      "id": "01_gta_sketch",
+      "title": "Экшен-скетч: GTA-стиль",
+      "format": "series",
+      "format_label": "AI-Сериал",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": ["auto", "beauty"],
+      "niche_label": "Товарка и Услуги",
+      "duration": "12s",
+      "tagline": "Динамичный 3D-экшен в первые 2 секунды без съёмок.",
+      "how_it_works": [
+        "Визуальный хук ломает скролл ленты на 1-й секунде и даёт высокий досмотр.",
+        "Отлично заходит под пересылки друзьям и массовые охваты в Reels/Shorts."
+      ],
+      "tech": "Veo 3.1 + Звуковой дизайн",
+      "factory_fit": "Можно ставить на поток и прогонять через uniq.sh",
+      "turnaround": "1-2 дня",
+      "price_client": null,
+      "price_cost": "~$2-4 за генерацию",
+      "video": "videos/01_gta_sketch.mp4",
+      "poster": "posters/01_gta_sketch.jpg"
+    },
+    {
+      "id": "02_series_sklad",
+      "title": "Склад-сериал: 3D-драма",
+      "format": "series",
+      "format_label": "AI-Сериал",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": ["experts", "it", "beauty"],
+      "niche_label": "Эксперты и IT",
+      "duration": "15s",
+      "tagline": "Сюжетная сцена с постоянными 3D-героями и диалогом.",
+      "how_it_works": [
+        "Персонажи закреплены по внешности от серии к серии - зрители подписываются ради продолжения.",
+        "В финале легко вшить нативную подводку к кодовому слову."
+      ],
+      "tech": "Face-lock 3D + Озвучка + Титры",
+      "factory_fit": "Серийный формат под подписку 30 видео/мес",
+      "turnaround": "1-2 дня",
+      "price_client": null,
+      "price_cost": "~$2-5 за эпизод",
+      "video": "videos/02_series_sklad.mp4",
+      "poster": "posters/02_series_sklad.jpg"
+    },
+    {
+      "id": "03_photoreal_perfume",
+      "title": "Глянец без съёмок",
+      "format": "photoreal",
+      "format_label": "Фотореал",
+      "goal": "offer",
+      "goal_label": "Прямой оффер",
+      "niches": ["beauty"],
+      "niche_label": "Бьюти и Товарка",
+      "duration": "8s",
+      "tagline": "Крупный план, живые эмоции и ваш продукт в кадре.",
+      "how_it_works": [
+        "Передаёт реальную текстуру флакона или товара без аренды студии и моделей.",
+        "Короткий ритм 8 секунд легко докручивается до 100%+ досматриваемости."
+      ],
+      "tech": "Фото-референс товара + Veo 3.1",
+      "factory_fit": "Идеально для товарного потока и тестов офферов",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$2-3 за шот",
+      "video": "videos/03_photoreal_perfume.mp4",
+      "poster": "posters/03_photoreal_perfume.jpg"
+    },
+    {
+      "id": "04_photoreal_boutique",
+      "title": "Бутик и атмосфера",
+      "format": "photoreal",
+      "format_label": "Фотореал",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": ["beauty", "auto"],
+      "niche_label": "Бьюти и Офлайн",
+      "duration": "10s",
+      "tagline": "Лакшери-эстетика бренда, которую путают с живой камерой.",
+      "how_it_works": [
+        "Создаёт ощущение дорогого шоурума или сервиса с первого кадра.",
+        "Поднимает доверие к чеку и переводит тёплых зрителей в профиль."
+      ],
+      "tech": "Фотореал I2V + Цветокор",
+      "factory_fit": "Масштабируется под разные локации и товары",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$2-4 за ролик",
+      "video": "videos/04_photoreal_boutique.mp4",
+      "poster": "posters/04_photoreal_boutique.jpg"
+    },
+    {
+      "id": "05_ui_service_offer",
+      "title": "Оффер сервиса за 15 сек",
+      "format": "ui",
+      "format_label": "Продуктовый UI",
+      "goal": "offer",
+      "goal_label": "Прямой оффер",
+      "niches": ["it"],
+      "niche_label": "IT и Сервисы",
+      "duration": "15s",
+      "tagline": "Персонаж плюс понятная плашка интерфейса и призыв к действию.",
+      "how_it_works": [
+        "За 15 секунд зритель видит проблему, интерфейс решения и готовый результат.",
+        "Прямой вход в Telegram-бота, мини-апп или директ по кодовому слову."
+      ],
+      "tech": "3D-персонаж + UI-оверлей + Моушн",
+      "factory_fit": "Конверсионный шаблон под IT и подписки",
+      "turnaround": "1-2 дня",
+      "price_client": null,
+      "price_cost": "~$2-4 за ролик",
+      "video": "videos/05_ui_service_offer.mp4",
+      "poster": "posters/05_ui_service_offer.jpg"
+    },
+    {
+      "id": "06_ui_app_flow",
+      "title": "Схема работы продукта",
+      "format": "ui",
+      "format_label": "Продуктовый UI",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": ["it", "experts"],
+      "niche_label": "IT и Сервисы",
+      "duration": "15s",
+      "tagline": "Наглядная механика сервиса и сценариев без скучных скринкастов.",
+      "how_it_works": [
+        "Показывает стек сервисов и связку целиком на одном чистом экране.",
+        "Хорошо работает на холодную B2B-аудиторию и быстрое понимание пользы."
+      ],
+      "tech": "Гибрид 3D + Продуктовая графика",
+      "factory_fit": "Легко адаптируется под любой бот, SaaS или воронку",
+      "turnaround": "1-2 дня",
+      "price_client": null,
+      "price_cost": "~$2-4 за ролик",
+      "video": "videos/06_ui_app_flow.mp4",
+      "poster": "posters/06_ui_app_flow.jpg"
+    },
+    {
+      "id": "07_avatar_lipsync_en",
+      "title": "Липсинк на английском (США)",
+      "format": "avatar",
+      "format_label": "Аватар / Липсинк",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": ["beauty", "experts", "it"],
+      "niche_label": "Зарубежка и Товарка",
+      "duration": "31s",
+      "tagline": "Живой обзор с точным липсинком и титрами под рынок США.",
+      "how_it_works": [
+        "Сохраняется тембр и харизма спикера, но речь и субтитры звучат на нативном английском.",
+        "Готовое решение для запуска сетки аккаунтов под US/Tier-1 аудиторию."
+      ],
+      "tech": "Omni + SeedVC голос + Apple-титры",
+      "factory_fit": "Перевод RU-контента на любые языки на потоке",
+      "turnaround": "2 дня",
+      "price_client": null,
+      "price_cost": "~$4-7 за ролик",
+      "video": "videos/07_avatar_lipsync_en.mp4",
+      "poster": "posters/07_avatar_lipsync_en.jpg"
+    },
+    {
+      "id": "08_avatar_podcast",
+      "title": "AI-подкаст с экспертом",
+      "format": "avatar",
+      "format_label": "Аватар / Липсинк",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": ["experts", "auto"],
+      "niche_label": "Эксперты и Услуги",
+      "duration": "15s",
+      "tagline": "Реалистичный спикер у студийного микрофона без выезда на запись.",
+      "how_it_works": [
+        "Выглядит как фрагмент дорогого подкаста и вызывает мгновенное доверие к тезису.",
+        "Удобно тестировать десятки экспертных хуков по сценарию за один вечер."
+      ],
+      "tech": "Студийный аватар + Липсинк",
+      "factory_fit": "Поток 30 роликов без участия живого спикера",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$2-4 за ролик",
+      "video": "videos/08_avatar_podcast.mp4",
+      "poster": "posters/08_avatar_podcast.jpg"
+    },
+    {
+      "id": "09_motion_case_3m",
+      "title": "Кейс в цифрах: 3М vs 50к",
+      "format": "motion",
+      "format_label": "Моушн и Кейсы",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": ["auto", "experts"],
+      "niche_label": "Авто и Услуги",
+      "duration": "56s",
+      "tagline": "Разбор реальной экономии в деньгах с чистой графикой и аватаром.",
+      "how_it_works": [
+        "Бьёт прямо в боль клиента контрастом цифр уже на 1-м кадре.",
+        "Держит внимание до конца за счёт смены планов, титров и чётких цифр."
+      ],
+      "tech": "Remotion-графика + 3D-аватар + Озвучка",
+      "factory_fit": "Упаковка твёрдых кейсов и цифр для ниш B2C/B2B",
+      "turnaround": "2-3 дня",
+      "price_client": null,
+      "price_cost": "~$3-6 за ролик",
+      "video": "videos/09_motion_case_3m.mp4",
+      "poster": "posters/09_motion_case_3m.jpg"
+    },
+    {
+      "id": "10_hybrid_farm_reel",
+      "title": "Ферма в деле: живые кадры",
+      "format": "motion",
+      "format_label": "Моушн и Кейсы",
+      "goal": "offer",
+      "goal_label": "Прямой оффер",
+      "niches": ["it", "experts"],
+      "niche_label": "IT и Консалтинг",
+      "duration": "49s",
+      "tagline": "Гибрид живой съёмки устройств, инфографики и быстрого монтажа.",
+      "how_it_works": [
+        "Доказывает работоспособность системы реальными кадрами фермы и экранов.",
+        "Закрывает скепсис перед покупкой и ведёт прямо в диалог."
+      ],
+      "tech": "Гибридный монтаж + Кинетические титры",
+      "factory_fit": "Флагманский ролик под закреп и прогрев",
+      "turnaround": "2-3 дня",
+      "price_client": null,
+      "price_cost": "~$3-5 за ролик",
+      "video": "videos/10_hybrid_farm_reel.mp4",
+      "poster": "posters/10_hybrid_farm_reel.jpg"
+    }
+  ]
+}

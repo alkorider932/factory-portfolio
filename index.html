@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Контент-завод · Портфолио форматов 9:16</title>
+<script src="https://telegram.org/js/telegram-web-app.js" async></script>
+<style>
+:root{
+  --bg:#0c0c0f;
+  --surface:#15151a;
+  --surface-2:#1d1d24;
+  --line:rgba(255,255,255,.10);
+  --line-strong:rgba(255,255,255,.18);
+  --ink:#ffffff;
+  --muted:#a1a1aa;
+  --acc:#3392ff;
+  --ok:#00d492;
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter','Segoe UI',Roboto,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  min-height:100vh;
+  overflow-x:hidden;
+}
+.wrap{max-width:1160px;width:100%;margin:0 auto;padding:20px 16px 56px;overflow-x:clip}
+
+/* Header */
+.head{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:12px 16px;
+  padding-bottom:18px;
+  border-bottom:1px solid var(--line);
+}
+.head > div:first-child{min-width:0;flex:1 1 240px}
+.eyebrow{
+  font-size:11px;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  font-weight:700;
+  color:var(--acc);
+  margin-bottom:6px;
+}
+h1{font-size:clamp(22px,3.2vw,32px);font-weight:800;letter-spacing:-.02em;line-height:1.12}
+.sub{font-size:14px;color:var(--muted);margin-top:6px;line-height:1.4}
+.head-right{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.count-pill{
+  font-size:12px;
+  font-weight:700;
+  color:var(--ink);
+  background:var(--surface-2);
+  border:1px solid var(--line);
+  padding:7px 12px;
+  border-radius:999px;
+  white-space:nowrap;
+}
+.partner-badge{
+  display:none;
+  font-size:11px;
+  font-weight:700;
+  color:#07241a;
+  background:var(--ok);
+  padding:7px 11px;
+  border-radius:999px;
+  white-space:nowrap;
+}
+body.is-partner .partner-badge{display:inline-block}
+
+/* Filters */
+.filters{
+  position:sticky;
+  top:0;
+  z-index:20;
+  background:rgba(12,12,15,.92);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  padding:14px 0 12px;
+  margin-bottom:16px;
+  border-bottom:1px solid var(--line);
+  min-width:0;
+  max-width:100%;
+}
+.tabs{
+  display:flex;
+  gap:8px;
+  overflow-x:auto;
+  scrollbar-width:none;
+  padding-bottom:10px;
+  min-width:0;
+  max-width:100%;
+}
+.tabs::-webkit-scrollbar{display:none}
+.tab{
+  appearance:none;
+  border:1px solid var(--line);
+  background:var(--surface);
+  color:#d4d4d8;
+  font-size:13px;
+  font-weight:700;
+  padding:9px 14px;
+  border-radius:999px;
+  cursor:pointer;
+  white-space:nowrap;
+  flex-shrink:0;
+  transition:background .15s,border-color .15s,color .15s;
+}
+.tab:hover{border-color:var(--line-strong);color:#fff}
+.tab.active{background:var(--acc);border-color:var(--acc);color:#fff}
+
+.chip-row{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:8px;
+  min-width:0;
+  max-width:100%;
+}
+.chip-group{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  overflow-x:auto;
+  scrollbar-width:none;
+  min-width:0;
+  max-width:100%;
+  padding-bottom:2px;
+}
+.chip-group::-webkit-scrollbar{display:none}
+.chip{
+  flex-shrink:0;
+}
+.chip-lbl{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;white-space:nowrap;margin-right:2px}
+.chip{
+  appearance:none;
+  border:1px solid var(--line);
+  background:transparent;
+  color:var(--muted);
+  font-size:12px;
+  font-weight:600;
+  padding:5px 11px;
+  border-radius:999px;
+  cursor:pointer;
+  white-space:nowrap;
+  transition:all .15s;
+}
+.chip:hover{color:#fff;border-color:var(--line-strong)}
+.chip.active{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.32);color:#fff}
+.chip-sep{width:1px;height:18px;background:var(--line);margin:0 4px}
+@media(max-width:720px){
+  .chip-sep{display:none}
+  .chip-row{gap:8px}
+}
+
+/* Grid */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:14px;
+}
+@media(max-width:960px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+
+.card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  overflow:hidden;
+  cursor:pointer;
+  display:flex;
+  flex-direction:column;
+  transition:transform .16s ease,border-color .16s ease;
+}
+.card:hover{transform:translateY(-2px);border-color:rgba(51,146,255,.55)}
+.thumb{
+  position:relative;
+  width:100%;
+  aspect-ratio:9/16;
+  background:#09090b;
+  overflow:hidden;
+}
+.thumb img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+  transition:transform .28s ease;
+}
+.card:hover .thumb img{transform:scale(1.03)}
+.thumb::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg,rgba(0,0,0,.42) 0%,rgba(0,0,0,0) 28%,rgba(0,0,0,0) 68%,rgba(0,0,0,.55) 100%);
+  pointer-events:none;
+}
+.badge-fmt,.badge-dur{
+  position:absolute;
+  top:9px;
+  z-index:2;
+  font-size:10.5px;
+  font-weight:700;
+  padding:4px 8px;
+  border-radius:999px;
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
+}
+.badge-fmt{left:9px;background:rgba(12,12,15,.72);color:#fff;border:1px solid rgba(255,255,255,.18)}
+.badge-dur{right:9px;background:rgba(12,12,15,.72);color:#e4e4e7;border:1px solid rgba(255,255,255,.14)}
+.play-ico{
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  z-index:2;
+  width:44px;
+  height:44px;
+  border-radius:50%;
+  background:rgba(12,12,15,.68);
+  border:1.5px solid rgba(255,255,255,.45);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  transition:transform .16s ease,background .16s ease;
+}
+.card:hover .play-ico{transform:translate(-50%,-50%) scale(1.08);background:var(--acc);border-color:var(--acc)}
+.play-ico svg{width:16px;height:16px;fill:#fff;margin-left:2px}
+
+.card-body{padding:11px 12px 13px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card-title{font-size:14.5px;font-weight:800;line-height:1.25;color:#fff}
+.card-tag{
+  font-size:12px;
+  line-height:1.35;
+  color:var(--muted);
+  display:-webkit-box;
+  -webkit-line-clamp:2;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
+}
+
+.empty{
+  grid-column:1/-1;
+  text-align:center;
+  padding:52px 16px;
+  background:var(--surface);
+  border:1px dashed var(--line-strong);
+  border-radius:var(--radius);
+}
+.empty p{color:var(--muted);font-size:14px;margin-bottom:12px}
+.reset-btn{
+  border:none;
+  background:var(--acc);
+  color:#fff;
+  font-size:13px;
+  font-weight:700;
+  padding:9px 16px;
+  border-radius:999px;
+  cursor:pointer;
+}
+
+/* Modal */
+.modal{
+  position:fixed;
+  inset:0;
+  z-index:50;
+  background:rgba(6,6,8,.84);
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:16px;
+}
+.modal.open{display:flex}
+.dialog{
+  width:min(860px,100%);
+  max-height:92vh;
+  background:var(--surface);
+  border:1px solid var(--line-strong);
+  border-radius:20px;
+  overflow:hidden;
+  display:grid;
+  grid-template-columns:minmax(260px,340px) 1fr;
+  position:relative;
+}
+@media(max-width:740px){
+  .modal{padding:8px}
+  .dialog{grid-template-columns:1fr;max-height:95vh;overflow-y:auto}
+}
+.player-col{
+  background:#050507;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+  padding:10px;
+}
+.player-col video{
+  width:100%;
+  max-height:76vh;
+  aspect-ratio:9/16;
+  border-radius:12px;
+  background:#000;
+  object-fit:contain;
+}
+@media(max-width:740px){
+  .player-col video{max-height:54vh}
+}
+.info-col{
+  padding:22px 22px 20px;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  overflow-y:auto;
+}
+.close-btn{
+  position:absolute;
+  top:12px;
+  right:12px;
+  z-index:5;
+  width:34px;
+  height:34px;
+  border-radius:50%;
+  border:1px solid var(--line-strong);
+  background:rgba(21,21,26,.9);
+  color:#fff;
+  font-size:18px;
+  line-height:1;
+  cursor:pointer;
+}
+.close-btn:hover{background:#27272f}
+.meta-pills{display:flex;flex-wrap:wrap;gap:6px;padding-right:34px}
+.pill{
+  font-size:11px;
+  font-weight:700;
+  padding:4px 9px;
+  border-radius:999px;
+  background:var(--surface-2);
+  border:1px solid var(--line);
+  color:#e4e4e7;
+}
+.pill.acc{color:var(--acc);border-color:rgba(51,146,255,.35)}
+.info-col h2{font-size:22px;font-weight:800;line-height:1.18}
+.info-tag{font-size:14px;color:#d4d4d8;line-height:1.45}
+.box{
+  background:var(--surface-2);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:12px 14px;
+}
+.box-title{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);margin-bottom:8px}
+.box ul{list-style:none;display:flex;flex-direction:column;gap:7px}
+.box li{font-size:13px;line-height:1.4;color:#e4e4e7;padding-left:14px;position:relative}
+.box li::before{content:"•";position:absolute;left:0;color:var(--acc);font-weight:800}
+.tech-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tech-k{font-size:11px;color:var(--muted);margin-bottom:2px}
+.tech-v{font-size:13px;font-weight:700;color:#fff;line-height:1.3}
+
+.price-box{
+  display:none;
+  border:1px solid rgba(0,212,146,.32);
+  background:rgba(0,212,146,.08);
+  border-radius:12px;
+  padding:11px 14px;
+}
+.price-box.visible{display:block}
+.price-val{font-size:15px;font-weight:800;color:var(--ok)}
+
+.modal-foot{
+  margin-top:auto;
+  padding-top:6px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.nav-btn{
+  border:1px solid var(--line-strong);
+  background:var(--surface-2);
+  color:#fff;
+  font-size:13px;
+  font-weight:700;
+  padding:11px 13px;
+  border-radius:12px;
+  cursor:pointer;
+}
+.nav-btn:disabled{opacity:.35;cursor:not-allowed}
+.cta-btn{
+  flex:1;
+  text-align:center;
+  text-decoration:none;
+  background:var(--acc);
+  color:#fff;
+  font-size:14px;
+  font-weight:800;
+  padding:12px 16px;
+  border-radius:12px;
+}
+.cta-btn:hover{filter:brightness(1.08)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="head">
+    <div>
+      <div class="eyebrow">Контент-завод · Витрина форматов 9:16</div>
+      <h1>Примеры роликов под любую нишу</h1>
+      <p class="sub">Фильтруй по формату, задаче и нише. Нажми на карточку, чтобы посмотреть видео со звуком.</p>
+    </div>
+    <div class="head-right">
+      <span class="partner-badge">Режим партнёра</span>
+      <span class="count-pill" id="countPill">10 роликов</span>
+    </div>
+  </header>
+
+  <section class="filters" aria-label="Фильтры">
+    <div class="tabs" id="formatTabs"></div>
+    <div class="chip-row">
+      <div class="chip-group" id="goalChips"><span class="chip-lbl">Задача:</span></div>
+      <div class="chip-sep"></div>
+      <div class="chip-group" id="nicheChips"><span class="chip-lbl">Ниша:</span></div>
+    </div>
+  </section>
+
+  <main class="grid" id="grid"></main>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="dialog">
+    <button class="close-btn" id="closeBtn" aria-label="Закрыть">&times;</button>
+    <div class="player-col">
+      <video id="mVideo" controls playsinline preload="metadata"></video>
+    </div>
+    <div class="info-col">
+      <div class="meta-pills">
+        <span class="pill acc" id="mFmt"></span>
+        <span class="pill" id="mGoal"></span>
+        <span class="pill" id="mNiche"></span>
+        <span class="pill" id="mDur"></span>
+      </div>
+      <h2 id="mTitle"></h2>
+      <p class="info-tag" id="mTag"></p>
+      <div class="box">
+        <div class="box-title">Как работает ролик</div>
+        <ul id="mNotes"></ul>
+      </div>
+      <div class="box">
+        <div class="tech-grid">
+          <div>
+            <div class="tech-k">Сборка</div>
+            <div class="tech-v" id="mTech"></div>
+          </div>
+          <div>
+            <div class="tech-k">Срок выпуска</div>
+            <div class="tech-v" id="mTurnaround"></div>
+          </div>
+        </div>
+        <div style="margin-top:10px">
+          <div class="tech-k">Масштабирование</div>
+          <div class="tech-v" id="mFit"></div>
+        </div>
+      </div>
+      <div class="price-box" id="mPriceBox">
+        <div class="box-title" style="color:var(--ok);margin-bottom:4px" id="mPriceLabel">Экономика</div>
+        <div class="price-val" id="mPriceVal"></div>
+      </div>
+      <div class="modal-foot">
+        <button class="nav-btn" id="prevBtn" title="Предыдущий">&larr;</button>
+        <button class="nav-btn" id="nextBtn" title="Следующий">&rarr;</button>
+        <a class="cta-btn" id="ctaBtn" target="_blank" rel="noopener">Хочу такой формат</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const CATALOG_FALLBACK = {
+  "version": "1.0",
+  "show_prices": false,
+  "cta_username": "preevolution_new",
+  "formats": [
+    { "id": "all", "label": "Все форматы" },
+    { "id": "series", "label": "AI-Сериалы и Скетчи" },
+    { "id": "photoreal", "label": "Фотореал и Лайфстайл" },
+    { "id": "ui", "label": "Продуктовый UI" },
+    { "id": "avatar", "label": "Аватар и Липсинк" },
+    { "id": "motion", "label": "Моушн и Разборы" }
+  ],
+  "goals": [
+    { "id": "all", "label": "Любая задача" },
+    { "id": "viral", "label": "Вирал / Охваты" },
+    { "id": "trust", "label": "Доверие / Кейс" },
+    { "id": "offer", "label": "Прямой оффер" }
+  ],
+  "niches": [
+    { "id": "all", "label": "Все ниши" },
+    { "id": "it", "label": "IT и Сервисы" },
+    { "id": "beauty", "label": "Бьюти и Товарка" },
+    { "id": "auto", "label": "Авто и Услуги" },
+    { "id": "experts", "label": "Эксперты" }
+  ],
+  "items": [
+    {
+      "id": "01_gta_sketch",
+      "title": "Экшен-скетч: GTA-стиль",
+      "format": "series",
+      "format_label": "AI-Сериал",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": ["auto", "beauty"],
+      "niche_label": "Товарка и Услуги",
+      "duration": "12s",
+      "tagline": "Динамичный 3D-экшен в первые 2 секунды без съёмок.",
+      "how_it_works": [
+        "Визуальный хук ломает скролл ленты на 1-й секунде и даёт высокий досмотр.",
+        "Отлично заходит под пересылки друзьям и массовые охваты в Reels/Shorts."
+      ],
+      "tech": "Veo 3.1 + Звуковой дизайн",
+      "factory_fit": "Можно ставить на поток и прогонять через uniq.sh",
+      "turnaround": "1-2 дня",
+      "price_client": null,
+      "price_cost": "~$2-4 за генерацию",
+      "video": "videos/01_gta_sketch.mp4",
+      "poster": "posters/01_gta_sketch.jpg"
+    },
+    {
+      "id": "02_series_sklad",
+      "title": "Склад-сериал: 3D-драма",
+      "format": "series",
+      "format_label": "AI-Сериал",
+      "goal": "viral",
+      "goal_label": "Вирал / Охваты",
+      "niches": ["experts", "it", "beauty"],
+      "niche_label": "Эксперты и IT",
+      "duration": "15s",
+      "tagline": "Сюжетная сцена с постоянными 3D-героями и диалогом.",
+      "how_it_works": [
+        "Персонажи закреплены по внешности от серии к серии - зрители подписываются ради продолжения.",
+        "В финале легко вшить нативную подводку к кодовому слову."
+      ],
+      "tech": "Face-lock 3D + Озвучка + Титры",
+      "factory_fit": "Серийный формат под подписку 30 видео/мес",
+      "turnaround": "1-2 дня",
+      "price_client": null,
+      "price_cost": "~$2-5 за эпизод",
+      "video": "videos/02_series_sklad.mp4",
+      "poster": "posters/02_series_sklad.jpg"
+    },
+    {
+      "id": "03_photoreal_perfume",
+      "title": "Глянец без съёмок",
+      "format": "photoreal",
+      "format_label": "Фотореал",
+      "goal": "offer",
+      "goal_label": "Прямой оффер",
+      "niches": ["beauty"],
+      "niche_label": "Бьюти и Товарка",
+      "duration": "8s",
+      "tagline": "Крупный план, живые эмоции и ваш продукт в кадре.",
+      "how_it_works": [
+        "Передаёт реальную текстуру флакона или товара без аренды студии и моделей.",
+        "Короткий ритм 8 секунд легко докручивается до 100%+ досматриваемости."
+      ],
+      "tech": "Фото-референс товара + Veo 3.1",
+      "factory_fit": "Идеально для товарного потока и тестов офферов",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$2-3 за шот",
+      "video": "videos/03_photoreal_perfume.mp4",
+      "poster": "posters/03_photoreal_perfume.jpg"
+    },
+    {
+      "id": "04_photoreal_boutique",
+      "title": "Бутик и атмосфера",
+      "format": "photoreal",
+      "format_label": "Фотореал",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": ["beauty", "auto"],
+      "niche_label": "Бьюти и Офлайн",
+      "duration": "10s",
+      "tagline": "Лакшери-эстетика бренда, которую путают с живой камерой.",
+      "how_it_works": [
+        "Создаёт ощущение дорогого шоурума или сервиса с первого кадра.",
+        "Поднимает доверие к чеку и переводит тёплых зрителей в профиль."
+      ],
+      "tech": "Фотореал I2V + Цветокор",
+      "factory_fit": "Масштабируется под разные локации и товары",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$2-4 за ролик",
+      "video": "videos/04_photoreal_boutique.mp4",
+      "poster": "posters/04_photoreal_boutique.jpg"
+    },
+    {
+      "id": "05_ui_service_offer",
+      "title": "Оффер сервиса за 15 сек",
+      "format": "ui",
+      "format_label": "Продуктовый UI",
+      "goal": "offer",
+      "goal_label": "Прямой оффер",
+      "niches": ["it"],
+      "niche_label": "IT и Сервисы",
+      "duration": "15s",
+      "tagline": "Персонаж плюс понятная плашка интерфейса и призыв к действию.",
+      "how_it_works": [
+        "За 15 секунд зритель видит проблему, интерфейс решения и готовый результат.",
+        "Прямой вход в Telegram-бота, мини-апп или директ по кодовому слову."
+      ],
+      "tech": "3D-персонаж + UI-оверлей + Моушн",
+      "factory_fit": "Конверсионный шаблон под IT и подписки",
+      "turnaround": "1-2 дня",
+      "price_client": null,
+      "price_cost": "~$2-4 за ролик",
+      "video": "videos/05_ui_service_offer.mp4",
+      "poster": "posters/05_ui_service_offer.jpg"
+    },
+    {
+      "id": "06_ui_app_flow",
+      "title": "Схема работы продукта",
+      "format": "ui",
+      "format_label": "Продуктовый UI",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": ["it", "experts"],
+      "niche_label": "IT и Сервисы",
+      "duration": "15s",
+      "tagline": "Наглядная механика сервиса и сценариев без скучных скринкастов.",
+      "how_it_works": [
+        "Показывает стек сервисов и связку целиком на одном чистом экране.",
+        "Хорошо работает на холодную B2B-аудиторию и быстрое понимание пользы."
+      ],
+      "tech": "Гибрид 3D + Продуктовая графика",
+      "factory_fit": "Легко адаптируется под любой бот, SaaS или воронку",
+      "turnaround": "1-2 дня",
+      "price_client": null,
+      "price_cost": "~$2-4 за ролик",
+      "video": "videos/06_ui_app_flow.mp4",
+      "poster": "posters/06_ui_app_flow.jpg"
+    },
+    {
+      "id": "07_avatar_lipsync_en",
+      "title": "Липсинк на английском (США)",
+      "format": "avatar",
+      "format_label": "Аватар / Липсинк",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": ["beauty", "experts", "it"],
+      "niche_label": "Зарубежка и Товарка",
+      "duration": "31s",
+      "tagline": "Живой обзор с точным липсинком и титрами под рынок США.",
+      "how_it_works": [
+        "Сохраняется тембр и харизма спикера, но речь и субтитры звучат на нативном английском.",
+        "Готовое решение для запуска сетки аккаунтов под US/Tier-1 аудиторию."
+      ],
+      "tech": "Omni + SeedVC голос + Apple-титры",
+      "factory_fit": "Перевод RU-контента на любые языки на потоке",
+      "turnaround": "2 дня",
+      "price_client": null,
+      "price_cost": "~$4-7 за ролик",
+      "video": "videos/07_avatar_lipsync_en.mp4",
+      "poster": "posters/07_avatar_lipsync_en.jpg"
+    },
+    {
+      "id": "08_avatar_podcast",
+      "title": "AI-подкаст с экспертом",
+      "format": "avatar",
+      "format_label": "Аватар / Липсинк",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": ["experts", "auto"],
+      "niche_label": "Эксперты и Услуги",
+      "duration": "15s",
+      "tagline": "Реалистичный спикер у студийного микрофона без выезда на запись.",
+      "how_it_works": [
+        "Выглядит как фрагмент дорогого подкаста и вызывает мгновенное доверие к тезису.",
+        "Удобно тестировать десятки экспертных хуков по сценарию за один вечер."
+      ],
+      "tech": "Студийный аватар + Липсинк",
+      "factory_fit": "Поток 30 роликов без участия живого спикера",
+      "turnaround": "1 день",
+      "price_client": null,
+      "price_cost": "~$2-4 за ролик",
+      "video": "videos/08_avatar_podcast.mp4",
+      "poster": "posters/08_avatar_podcast.jpg"
+    },
+    {
+      "id": "09_motion_case_3m",
+      "title": "Кейс в цифрах: 3М vs 50к",
+      "format": "motion",
+      "format_label": "Моушн и Кейсы",
+      "goal": "trust",
+      "goal_label": "Доверие / Кейс",
+      "niches": ["auto", "experts"],
+      "niche_label": "Авто и Услуги",
+      "duration": "56s",
+      "tagline": "Разбор реальной экономии в деньгах с чистой графикой и аватаром.",
+      "how_it_works": [
+        "Бьёт прямо в боль клиента контрастом цифр уже на 1-м кадре.",
+        "Держит внимание до конца за счёт смены планов, титров и чётких цифр."
+      ],
+      "tech": "Remotion-графика + 3D-аватар + Озвучка",
+      "factory_fit": "Упаковка твёрдых кейсов и цифр для ниш B2C/B2B",
+      "turnaround": "2-3 дня",
+      "price_client": null,
+      "price_cost": "~$3-6 за ролик",
+      "video": "videos/09_motion_case_3m.mp4",
+      "poster": "posters/09_motion_case_3m.jpg"
+    },
+    {
+      "id": "10_hybrid_farm_reel",
+      "title": "Ферма в деле: живые кадры",
+      "format": "motion",
+      "format_label": "Моушн и Кейсы",
+      "goal": "offer",
+      "goal_label": "Прямой оффер",
+      "niches": ["it", "experts"],
+      "niche_label": "IT и Консалтинг",
+      "duration": "49s",
+      "tagline": "Гибрид живой съёмки устройств, инфографики и быстрого монтажа.",
+      "how_it_works": [
+        "Доказывает работоспособность системы реальными кадрами фермы и экранов.",
+        "Закрывает скепсис перед покупкой и ведёт прямо в диалог."
+      ],
+      "tech": "Гибридный монтаж + Кинетические титры",
+      "factory_fit": "Флагманский ролик под закреп и прогрев",
+      "turnaround": "2-3 дня",
+      "price_client": null,
+      "price_cost": "~$3-5 за ролик",
+      "video": "videos/10_hybrid_farm_reel.mp4",
+      "poster": "posters/10_hybrid_farm_reel.jpg"
+    }
+  ]
+};
+
+const params = new URLSearchParams(location.search);
+const viewMode = params.get("view") === "partner" ? "partner" : "client";
+if (viewMode === "partner") document.body.classList.add("is-partner");
+
+const tg = window.Telegram && window.Telegram.WebApp ? window.Telegram.WebApp : null;
+if (tg) {
+  try { tg.ready(); tg.expand(); } catch (e) {}
+}
+
+let catalog = CATALOG_FALLBACK;
+const state = { format: "all", goal: "all", niche: "all", filtered: [], currentIndex: -1 };
+
+function decl(n) {
+  const m10 = n % 10, m100 = n % 100;
+  if (m10 === 1 && m100 !== 11) return `${n} ролик`;
+  if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return `${n} ролика`;
+  return `${n} роликов`;
+}
+
+function renderFilters() {
+  const tabsEl = document.getElementById("formatTabs");
+  tabsEl.innerHTML = catalog.formats.map(f =>
+    `<button class="tab ${state.format === f.id ? "active" : ""}" data-fmt="${f.id}">${f.label}</button>`
+  ).join("");
+  tabsEl.querySelectorAll("button").forEach(btn => btn.onclick = () => {
+    state.format = btn.dataset.fmt;
+    renderFilters();
+    renderGrid();
+  });
+
+  const goalEl = document.getElementById("goalChips");
+  goalEl.innerHTML = `<span class="chip-lbl">Задача:</span>` + catalog.goals.map(g =>
+    `<button class="chip ${state.goal === g.id ? "active" : ""}" data-goal="${g.id}">${g.label}</button>`
+  ).join("");
+  goalEl.querySelectorAll("button").forEach(btn => btn.onclick = () => {
+    state.goal = btn.dataset.goal;
+    renderFilters();
+    renderGrid();
+  });
+
+  const nicheEl = document.getElementById("nicheChips");
+  nicheEl.innerHTML = `<span class="chip-lbl">Ниша:</span>` + catalog.niches.map(n =>
+    `<button class="chip ${state.niche === n.id ? "active" : ""}" data-niche="${n.id}">${n.label}</button>`
+  ).join("");
+  nicheEl.querySelectorAll("button").forEach(btn => btn.onclick = () => {
+    state.niche = btn.dataset.niche;
+    renderFilters();
+    renderGrid();
+  });
+}
+
+function renderGrid() {
+  state.filtered = catalog.items.filter(item => {
+    if (state.format !== "all" && item.format !== state.format) return false;
+    if (state.goal !== "all" && item.goal !== state.goal) return false;
+    if (state.niche !== "all" && !item.niches.includes(state.niche)) return false;
+    return true;
+  });
+
+  document.getElementById("countPill").textContent = decl(state.filtered.length);
+  const grid = document.getElementById("grid");
+
+  if (!state.filtered.length) {
+    grid.innerHTML = `
+      <div class="empty">
+        <p>Под эту комбинацию фильтров пока нет примеров.</p>
+        <button class="reset-btn" id="resetBtn">Сбросить фильтры</button>
+      </div>`;
+    document.getElementById("resetBtn").onclick = () => {
+      state.format = "all"; state.goal = "all"; state.niche = "all";
+      renderFilters(); renderGrid();
+    };
+    return;
+  }
+
+  grid.innerHTML = state.filtered.map((item, idx) => `
+    <article class="card" data-idx="${idx}" tabindex="0">
+      <div class="thumb">
+        <img src="${item.poster}" alt="${item.title}" loading="lazy">
+        <span class="badge-fmt">${item.format_label}</span>
+        <span class="badge-dur">${item.duration}</span>
+        <div class="play-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">${item.title}</div>
+        <div class="card-tag">${item.tagline}</div>
+      </div>
+    </article>
+  `).join("");
+
+  grid.querySelectorAll(".card").forEach(card => {
+    const idx = Number(card.dataset.idx);
+    card.onclick = () => openModal(idx);
+    card.onkeydown = (e) => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openModal(idx); }
+    };
+  });
+}
+
+function openModal(idx) {
+  if (idx < 0 || idx >= state.filtered.length) return;
+  state.currentIndex = idx;
+  const item = state.filtered[idx];
+
+  document.getElementById("mFmt").textContent = item.format_label;
+  document.getElementById("mGoal").textContent = item.goal_label;
+  document.getElementById("mNiche").textContent = item.niche_label;
+  document.getElementById("mDur").textContent = item.duration;
+  document.getElementById("mTitle").textContent = item.title;
+  document.getElementById("mTag").textContent = item.tagline;
+  document.getElementById("mNotes").innerHTML = item.how_it_works.map(x => `<li>${x}</li>`).join("");
+  document.getElementById("mTech").textContent = item.tech;
+  document.getElementById("mTurnaround").textContent = item.turnaround;
+  document.getElementById("mFit").textContent = item.factory_fit;
+
+  const priceBox = document.getElementById("mPriceBox");
+  const showPrices = Boolean(catalog.show_prices) || params.get("prices") === "1";
+  if (viewMode === "partner" && item.price_cost) {
+    document.getElementById("mPriceLabel").textContent = "Партнёрский расчёт";
+    document.getElementById("mPriceVal").textContent = `Себес производства: ${item.price_cost}`;
+    priceBox.classList.add("visible");
+  } else if (showPrices && item.price_client) {
+    document.getElementById("mPriceLabel").textContent = "Стоимость формата";
+    document.getElementById("mPriceVal").textContent = item.price_client;
+    priceBox.classList.add("visible");
+  } else {
+    priceBox.classList.remove("visible");
+  }
+
+  const msg = encodeURIComponent(`Привет! Интересен формат «${item.title}» (${item.id}) для моего проекта.`);
+  const ctaUrl = `https://t.me/${catalog.cta_username}?text=${msg}`;
+  const ctaBtn = document.getElementById("ctaBtn");
+  ctaBtn.href = ctaUrl;
+  ctaBtn.onclick = (e) => {
+    if (tg && typeof tg.openTelegramLink === "function") {
+      e.preventDefault();
+      tg.openTelegramLink(ctaUrl);
+    }
+  };
+
+  document.getElementById("prevBtn").disabled = idx === 0;
+  document.getElementById("nextBtn").disabled = idx === state.filtered.length - 1;
+
+  const vid = document.getElementById("mVideo");
+  vid.poster = item.poster;
+  if (vid.getAttribute("src") !== item.video) {
+    vid.src = item.video;
+  }
+  vid.muted = false;
+  vid.play().catch(() => {});
+
+  document.getElementById("modal").classList.add("open");
+  if (tg && tg.BackButton) {
+    try { tg.BackButton.show(); tg.BackButton.onClick(closeModal); } catch (e) {}
+  }
+}
+
+function closeModal() {
+  const vid = document.getElementById("mVideo");
+  vid.pause();
+  vid.removeAttribute("src");
+  vid.load();
+  document.getElementById("modal").classList.remove("open");
+  state.currentIndex = -1;
+  if (tg && tg.BackButton) {
+    try { tg.BackButton.offClick(closeModal); tg.BackButton.hide(); } catch (e) {}
+  }
+}
+
+document.getElementById("closeBtn").onclick = closeModal;
+document.getElementById("modal").onclick = (e) => { if (e.target.id === "modal") closeModal(); };
+document.getElementById("prevBtn").onclick = () => openModal(state.currentIndex - 1);
+document.getElementById("nextBtn").onclick = () => openModal(state.currentIndex + 1);
+document.addEventListener("keydown", (e) => {
+  if (!document.getElementById("modal").classList.contains("open")) return;
+  if (e.key === "Escape") closeModal();
+  if (e.key === "ArrowLeft" && state.currentIndex > 0) openModal(state.currentIndex - 1);
+  if (e.key === "ArrowRight" && state.currentIndex < state.filtered.length - 1) openModal(state.currentIndex + 1);
+});
+
+(async function init() {
+  try {
+    const res = await fetch("./catalog.json", { cache: "no-store" });
+    if (res.ok) catalog = await res.json();
+  } catch (e) {}
+  renderFilters();
+  renderGrid();
+})();
+</script>
+</body>
+</html>
