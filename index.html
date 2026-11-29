@@ -189,6 +189,9 @@ body.mod-on .mod-bar{display:flex}
 .mod-stats b{color:#fff}
 .mod-stats .k{color:var(--ok)}
 .mod-stats .r{color:var(--bad)}
+.sync-pill{font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--surface-2);color:var(--muted);cursor:pointer;white-space:nowrap}
+.sync-pill.ok{color:var(--ok);border-color:rgba(0,212,146,.4);background:rgba(0,212,146,.1)}
+.sync-pill.err{color:var(--bad);border-color:rgba(238,93,98,.4);background:rgba(238,93,98,.1)}
 .mod-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .act-btn{
   appearance:none;
@@ -541,7 +544,10 @@ body.mod-on .modal-mod{display:grid}
   </section>
 
   <section class="mod-bar" id="modBar" aria-label="Панель модерации">
-    <div class="mod-stats" id="modStats"></div>
+    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+      <div class="mod-stats" id="modStats"></div>
+      <button class="sync-pill" id="syncPill" title="Нажмите для ручной синхронизации с сервером">● Подключение...</button>
+    </div>
     <div class="mod-actions">
       <button class="act-btn primary" id="copyBtn">Скопировать одобренные (0)</button>
       <button class="act-btn" id="exportJsonBtn">Скачать JSON</button>
@@ -614,6 +620,8 @@ body.mod-on .modal-mod{display:grid}
 
 <script>
 const STORAGE_KEY = "factory_portfolio_moderation_v1";
+const DEFAULT_SYNC_API = "https://magnificent-arthritis-extract-minor.trycloudflare.com";
+const SYNC_KEY = "84846b82d1c8f6b2e049089f712d646d";
 const CATALOG_FALLBACK = {
   "version": "2.0",
   "show_prices": false,
@@ -1199,6 +1207,64 @@ const CATALOG_FALLBACK = {
 const params = new URLSearchParams(location.search);
 const viewMode = params.get("view") === "partner" ? "partner" : "client";
 if (viewMode === "partner") document.body.classList.add("is-partner");
+const SYNC_API = (params.get("api") || DEFAULT_SYNC_API).replace(/\/+$/, "");
+
+let syncSeq = 0;
+function fmtTime(iso) {
+  const d = iso ? new Date(iso) : new Date();
+  return d.toLocaleTimeString("ru-RU", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+}
+function setSyncUI(status, text) {
+  const pill = document.getElementById("syncPill");
+  if (!pill) return;
+  pill.classList.remove("ok", "err");
+  if (status === "ok") pill.classList.add("ok");
+  else if (status === "err") pill.classList.add("err");
+  pill.textContent = text;
+}
+async function syncVotesToServer(actionId = null, actionVal = null, source = "web") {
+  if (!SYNC_API) return;
+  const seq = ++syncSeq;
+  setSyncUI("pending", "Сохраняю на сервер...");
+  try {
+    const res = await fetch(`${SYNC_API}/votes`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-Sync-Key": SYNC_KEY },
+      body: JSON.stringify({ votes, action_id: actionId, action_val: actionVal, source })
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    if (seq === syncSeq) {
+      setSyncUI("ok", `● Сохранено на сервере (${fmtTime(data.updated_at)})`);
+    }
+  } catch (e) {
+    if (seq === syncSeq) {
+      setSyncUI("err", "⚠ Офлайн (сохранено локально)");
+    }
+  }
+}
+async function loadRemoteVotes() {
+  if (!SYNC_API || !modEnabled) return;
+  setSyncUI("pending", "● Синхронизация...");
+  try {
+    const res = await fetch(`${SYNC_API}/votes?t=${Date.now()}`, { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    const remote = (data && typeof data.votes === "object" && data.votes) ? data.votes : {};
+    if (Object.keys(remote).length > 0) {
+      votes = remote;
+      saveVotes(votes);
+      renderAll();
+      setSyncUI("ok", `● Синхронизировано (${fmtTime(data.updated_at)})`);
+    } else if (Object.keys(votes).length > 0) {
+      await syncVotesToServer(null, "hydrate", "local_hydrate");
+    } else {
+      setSyncUI("ok", "● Сервер подключён");
+    }
+  } catch (e) {
+    setSyncUI("err", "⚠ Нет связи с сервером (локально)");
+  }
+}
 
 let modEnabled = params.get("mode") !== "client";
 function syncModModeUI() {
@@ -1249,14 +1315,20 @@ function getCounts() {
 }
 
 function setVote(id, val) {
-  if (votes[id] === val) delete votes[id];
-  else votes[id] = val;
+  let effective = val;
+  if (votes[id] === val) {
+    delete votes[id];
+    effective = "clear";
+  } else {
+    votes[id] = val;
+  }
   saveVotes(votes);
   resetArmed = false;
   renderAll();
   if (state.currentIndex >= 0 && state.filtered[state.currentIndex]) {
     updateModalModButtons(state.filtered[state.currentIndex].id);
   }
+  syncVotesToServer(id, effective, state.currentIndex >= 0 ? "modal" : "card");
 }
 
 function renderModStats() {
@@ -1540,7 +1612,10 @@ document.getElementById("resetModBtn").onclick = () => {
   resetArmed = false;
   if (state.status !== "all") state.status = "all";
   renderAll();
+  syncVotesToServer(null, "reset", "toolbar");
 };
+
+document.getElementById("syncPill").onclick = () => syncVotesToServer(null, "manual_sync", "pill");
 
 document.getElementById("closeBtn").onclick = closeModal;
 document.getElementById("modal").onclick = (e) => { if (e.target.id === "modal") closeModal(); };
@@ -1564,6 +1639,7 @@ document.addEventListener("keydown", (e) => {
     if (res.ok) catalog = await res.json();
   } catch (e) {}
   renderAll();
+  loadRemoteVotes();
 })();
 </script>
 </body>
